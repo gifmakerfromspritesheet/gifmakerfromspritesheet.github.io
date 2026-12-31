@@ -36,6 +36,8 @@ function frameRects(sheetW, sheetH, opts) {
   var rows = clampInt(opts.rows, 1, 64, 1);
   var margin = clampInt(opts.margin || 0, 0, 10000, 0);
   var spacing = clampInt(opts.spacing || 0, 0, 10000, 0);
+  var offsetX = clampInt(opts.offsetX || 0, -10000, 10000, 0);
+  var offsetY = clampInt(opts.offsetY || 0, -10000, 10000, 0);
   var availW = sheetW - margin * 2 - spacing * (cols - 1);
   var availH = sheetH - margin * 2 - spacing * (rows - 1);
   var fw = opts.frameW > 0 ? Math.round(opts.frameW) : Math.floor(availW / cols);
@@ -45,8 +47,8 @@ function frameRects(sheetW, sheetH, opts) {
   var rects = [];
   for (var r = 0; r < rows; r++) {
     for (var c = 0; c < cols; c++) {
-      var x = margin + c * (fw + spacing);
-      var y = margin + r * (fh + spacing);
+      var x = margin + offsetX + c * (fw + spacing);
+      var y = margin + offsetY + r * (fh + spacing);
       if (x + fw > sheetW) x = Math.max(0, sheetW - fw);
       if (y + fh > sheetH) y = Math.max(0, sheetH - fh);
       rects.push({ x: x, y: y, w: fw, h: fh });
@@ -377,6 +379,8 @@ if (typeof document !== "undefined") {
     var frameHInput = document.getElementById("frame-h");
     var marginInput = document.getElementById("margin");
     var spacingInput = document.getElementById("spacing");
+    var offsetXInput = document.getElementById("offset-x");
+    var offsetYInput = document.getElementById("offset-y");
     var startInput = document.getElementById("start-frame");
     var endInput = document.getElementById("end-frame");
     var loopSelect = document.getElementById("loop-count");
@@ -405,7 +409,9 @@ if (typeof document !== "undefined") {
         frameW: clampInt(frameWInput.value, 0, 10000, 0),
         frameH: clampInt(frameHInput.value, 0, 10000, 0),
         margin: clampInt(marginInput.value, 0, 10000, 0),
-        spacing: clampInt(spacingInput.value, 0, 10000, 0)
+        spacing: clampInt(spacingInput.value, 0, 10000, 0),
+        offsetX: clampInt(offsetXInput.value, -10000, 10000, 0),
+        offsetY: clampInt(offsetYInput.value, -10000, 10000, 0)
       };
     }
     function currentRects() {
@@ -414,7 +420,7 @@ if (typeof document !== "undefined") {
       return orderFrames(rects, startInput.value, endInput.value || rects.length, orderSelect.value);
     }
     function updateFrameInfo() {
-      fpsValue.textContent = fpsInput.value + " FPS";
+      fpsValue.textContent = fpsInput.value + " FPS · " + Math.round(1000 / Math.max(1, Number(fpsInput.value) || 12)) + " ms";
       if (!sheet) { frameInfo.textContent = ""; return; }
       var rects = currentRects();
       if (!rects.length) { frameInfo.textContent = ""; return; }
@@ -656,7 +662,7 @@ if (typeof document !== "undefined") {
         }
       }
     });
-    [colsInput, rowsInput, fpsInput, frameWInput, frameHInput, marginInput, spacingInput,
+    [colsInput, rowsInput, fpsInput, frameWInput, frameHInput, marginInput, spacingInput, offsetXInput, offsetYInput,
      startInput, endInput, loopSelect, scaleSelect, bgModeSelect, bgColorInput, orderSelect]
       .forEach(function (el) {
         el.addEventListener("input", refresh);

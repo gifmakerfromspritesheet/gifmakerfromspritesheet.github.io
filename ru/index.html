@@ -49,7 +49,7 @@
 <a class="logo" href="/ru/"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="3" width="9" height="9" rx="2" fill="#6d28d9"/><rect x="13" y="3" width="9" height="9" rx="2" fill="#c2185b"/><rect x="2" y="14" width="9" height="9" rx="2" fill="#f59e0b"/><path d="M16 15.5l6 3.5-6 3.5z" fill="#0d9488"/></svg><span>GIF Maker from Sprite Sheet</span></a>
 <nav class="main-nav" id="main-nav">
 <a href="/sprite-sheet-to-gif/">Спрайт в GIF</a>
-<a href="/png-sprite-sheet-to-gif/">PNG спрайт</a>
+<a href="/sprite-sheet-to-gif-transparent/">PNG спрайт</a>
 <a href="/about/">О нас</a>
 <a href="/contact/">Контакт</a>
 </nav>
@@ -57,7 +57,7 @@
 <button id="theme-toggle" type="button">Ночь</button>
 <button id="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">&#9776;</button>
 </header>
-<nav class="mobile-page-strip"><a href="/sprite-sheet-to-gif/">Спрайт-лист в GIF</a><a href="/png-sprite-sheet-to-gif/">PNG спрайт-лист в GIF</a><a href="/animated-sprite-maker/">Создатель анимированных спрайтов</a><a href="/sprite-sheet-animator/">Аниматор спрайт-листа</a><a href="/gif-from-sprite-sheet-online/">GIF из спрайт-листа онлайн</a></nav>
+<nav class="mobile-page-strip"><a href="/sprite-sheet-to-gif/">Спрайт-лист в GIF</a><a href="/sprite-sheet-animator/">Аниматор спрайт-листа</a><a href="/animated-sprite-maker/">Создатель анимированных спрайтов</a><a href="/sprite-sheet-to-gif-transparent/">Sprite sheet в GIF прозрачный</a><a href="/sprite-sheet-to-animation/">Sprite sheet в анимацию</a></nav>
 <main>
 <div class="hero"><div class="wrap"><h1>Создать GIF из спрайт-листа</h1><p>Превратите одно изображение спрайт-листа в плавный анимированный GIF за несколько секунд. Всё работает в вашем браузере, поэтому ваши рисунки никогда не покидают ваше устройство.</p><span class="trust-pill">100% приватно, без загрузки</span></div></div>
 
@@ -99,6 +99,10 @@
 <div class="option-row">
 <label for="margin">Поле px</label><input type="number" id="margin" min="0" max="10000" value="0">
 <label for="spacing">Интервал px</label><input type="number" id="spacing" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="offset-x">Смещение X px</label><input type="number" id="offset-x" min="-10000" max="10000" value="0">
+<label for="offset-y">Смещение Y px</label><input type="number" id="offset-y" min="-10000" max="10000" value="0">
 </div>
 <div class="option-row">
 <label for="start-frame">Начальный кадр</label><input type="number" id="start-frame" min="1" max="4096" value="1">
@@ -237,8 +241,8 @@
 <div><strong>GIF Maker from Sprite Sheet</strong><br>Автор <a href="https://akshaypimple459.github.io/" rel="author nofollow noopener">Akshay Pimple</a></div>
 <nav><a href="/about/">О нас</a><a href="/contact/">Контакт</a><a href="/privacy-policy/">Политика конфиденциальности</a><a href="/disclaimer/">Отказ от ответственности</a><a href="/terms/">Условия</a></nav>
 </div></div></footer>
-<nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Главная</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Спрайт</span></a><a href="/png-sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Анимац.</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>О нас</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Контакт</span></a></nav>
+<nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Главная</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Спрайт</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Анимац.</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>О нас</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Контакт</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Загружено", "day": "День", "night": "Ночь", "framesWord": "кадров", "loadedStatus": "Спрайт-лист загружен. Проверьте просмотр, затем нажмите Создать GIF.", "loading": "Загрузка спрайт-листа в вашем браузере...", "done": "Готово. Ваш GIF готов к скачиванию.", "doneShort": "GIF готов", "onlyImage": "Пожалуйста, выберите файл изображения (PNG, JPG, WebP, GIF или BMP).", "decodeError": "Не удалось прочитать это изображение. Возможно, оно повреждено или не является настоящим файлом изображения.", "making": "Создание вашего GIF в браузере...", "makeError": "Не удалось создать GIF. Попробуйте меньше кадров или меньший размер результата."};</script>
-<script src="/assets/app.js?v=e2c50014" defer></script>
+<script src="/assets/app.js?v=e17369ab" defer></script>
 </body>
 </html>

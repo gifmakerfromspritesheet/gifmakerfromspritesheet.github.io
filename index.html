@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GIF Maker from Sprite Sheet Free Online</title>
-<meta name="description" content="Turn a sprite sheet into an animated GIF free in your browser. Set columns, rows and speed, preview live, no upload or sign-up.">
+<title>GIF Maker from Sprite Sheet Online Free</title>
+<meta name="description" content="Make a GIF from a sprite sheet online free in your browser. Columns, rows, FPS, transparent background, live preview, no upload.">
 <link rel="canonical" href="https://gifmakerfromspritesheet.github.io/">
 <link rel="alternate" hreflang="en" href="https://gifmakerfromspritesheet.github.io/">
 <link rel="alternate" hreflang="es" href="https://gifmakerfromspritesheet.github.io/es/">
@@ -33,8 +33,8 @@
 <link rel="alternate" hreflang="zh" href="https://gifmakerfromspritesheet.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://gifmakerfromspritesheet.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="GIF Maker from Sprite Sheet Free Online">
-<meta property="og:description" content="Turn a sprite sheet into an animated GIF free in your browser. Set columns, rows and speed, preview live, no upload or sign-up.">
+<meta property="og:title" content="GIF Maker from Sprite Sheet Online Free">
+<meta property="og:description" content="Make a GIF from a sprite sheet online free in your browser. Columns, rows, FPS, transparent background, live preview, no upload.">
 <meta property="og:url" content="https://gifmakerfromspritesheet.github.io/">
 <meta property="og:image" content="https://gifmakerfromspritesheet.github.io/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -50,7 +50,7 @@
 <a class="logo" href="/"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="3" width="9" height="9" rx="2" fill="#6d28d9"/><rect x="13" y="3" width="9" height="9" rx="2" fill="#c2185b"/><rect x="2" y="14" width="9" height="9" rx="2" fill="#f59e0b"/><path d="M16 15.5l6 3.5-6 3.5z" fill="#0d9488"/></svg><span>GIF Maker from Sprite Sheet</span></a>
 <nav class="main-nav" id="main-nav">
 <a href="/sprite-sheet-to-gif/">Sprite to GIF</a>
-<a href="/png-sprite-sheet-to-gif/">PNG Sprite</a>
+<a href="/sprite-sheet-to-gif-transparent/">PNG Sprite</a>
 <a href="/about/">About</a>
 <a href="/contact/">Contact</a>
 </nav>
@@ -58,7 +58,7 @@
 <button id="theme-toggle" type="button">Night</button>
 <button id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
 </header>
-<nav class="mobile-page-strip"><a href="/sprite-sheet-to-gif/">Sprite Sheet to GIF</a><a href="/png-sprite-sheet-to-gif/">PNG Sprite Sheet to GIF</a><a href="/animated-sprite-maker/">Animated Sprite Maker</a><a href="/sprite-sheet-animator/">Sprite Sheet Animator</a><a href="/gif-from-sprite-sheet-online/">GIF from Sprite Sheet Online</a></nav>
+<nav class="mobile-page-strip"><a href="/sprite-sheet-to-gif/">Sprite Sheet to GIF</a><a href="/sprite-sheet-animator/">Sprite Sheet Animator</a><a href="/animated-sprite-maker/">Animated Sprite Maker</a><a href="/sprite-sheet-to-gif-transparent/">Sprite Sheet to GIF Transparent</a><a href="/sprite-sheet-to-animation/">Sprite Sheet to Animation</a></nav>
 <main>
 <div class="hero"><div class="wrap"><h1>GIF Maker from Sprite Sheet</h1><p>Turn one sprite sheet image into a smooth animated GIF in seconds. Everything runs in your browser, so your artwork never leaves your device.</p><span class="trust-pill">100% Private, Zero Upload</span></div></div>
 
@@ -100,6 +100,10 @@
 <div class="option-row">
 <label for="margin">Margin px</label><input type="number" id="margin" min="0" max="10000" value="0">
 <label for="spacing">Spacing px</label><input type="number" id="spacing" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="offset-x">X offset px</label><input type="number" id="offset-x" min="-10000" max="10000" value="0">
+<label for="offset-y">Y offset px</label><input type="number" id="offset-y" min="-10000" max="10000" value="0">
 </div>
 <div class="option-row">
 <label for="start-frame">Start frame</label><input type="number" id="start-frame" min="1" max="4096" value="1">
@@ -167,7 +171,7 @@
 <details><summary>How many frames can the GIF have?</summary><p>There is no fixed frame limit. The practical limit is your device memory and the final file size. Sheets with a few hundred small frames are normally fine, while very large frames produce large GIF files.</p></details>
 </section>
 
-<section><h2>Sprite sheets in games, apps and the web</h2>
+<section><h2>Sprite sheet to animation in games, apps and the web</h2>
 <p>Sprite sheets have been part of game development for decades. Early consoles stored character poses in tile memory, and modern 2D engines still load one texture atlas instead of hundreds of small files, because fewer files means faster loading and smoother drawing. Indie developers draw walk cycles, attack animations, idle poses and effects as sheets, then slice them in their engine. Designers use the same idea for icon sets, emoji packs and loading spinners. A sheet is also the easiest way to share an animation with another person, because the whole movement travels inside one ordinary image file that anyone can open.</p>
 <p>Turning that sheet into a GIF makes the animation visible everywhere. A GIF plays by itself in a browser, in chat apps, in documents, in bug reports and in social media posts, with no engine, no code and no special viewer. That makes GIFs perfect for showing a teammate how a character moves, posting a progress update, documenting an animation bug, or previewing a sticker before it goes into a pack. This maker bridges the two worlds: your production sprite sheet goes in, and a shareable animated GIF comes out, without installing software or uploading your artwork to a stranger.</p>
 <h3>Common sprite sheet layouts</h3>
@@ -192,7 +196,7 @@
 </tbody></table>
 <p>Consistent content matters too. If one frame in the sheet is blank, the GIF will blink. If the last frame repeats the first frame, the loop will appear to pause. Use the start and end frame range to trim blank or duplicate cells at the edges of the sheet. The ping-pong order plays the frames forward and then backward, which suits bouncing, swinging and breathing motions that should not jump back to the start. Reverse order is handy when a sheet was drawn in the opposite direction of the movement you want.</p>
 </section>
-<section><h2>Transparency, colors and GIF file size</h2>
+<section><h2>Sprite sheet to GIF with transparent background, colors and file size</h2>
 <p>GIF is an old format with clear limits. Each GIF can show at most 256 colors, and transparency is a single fully transparent color rather than smooth alpha. Pixel art and flat illustration usually fit inside 256 colors easily, so the result looks identical to the sheet. Photographic or heavily shaded artwork has far more colors, so the encoder must choose a palette that represents the image as well as possible, and smooth gradients may show banding. This tool builds one shared palette from all frames, which keeps colors stable through the animation instead of shifting between frames. If your sprite uses soft shadows or glow effects with semi transparent pixels, those pixels become either solid or transparent in the GIF. Placing the animation on a solid background color often looks cleaner for such artwork.</p>
 <p>File size grows with frame size, frame count and color detail. A 64 by 64 pixel character with 8 frames makes a tiny GIF, while a 512 by 512 animation with 60 frames can reach several megabytes. To keep the file small, use the smallest output size that still looks sharp, trim unused frames with the range options, and avoid photographic noise in the sheet. The output size option can halve the dimensions for chat apps or double and triple them with crisp pixels for pixel art that would otherwise look too small. The finished size is shown next to the download button, so you can adjust and remake the GIF until it fits your limit.</p>
 <ul>
@@ -203,7 +207,7 @@
 <li>Loop forever for stickers and icons, play once for one shot effects, or set a repeat count for presentations.</li>
 </ul>
 </section>
-<section><h2>Using your GIF everywhere</h2>
+<section><h2>Make a GIF from a sprite sheet online for free, use it everywhere</h2>
 <p>Once downloaded, the GIF behaves like any other image file with built in motion. Drop it into a chat to show an animation, attach it to a bug report so a developer sees the exact glitch, embed it in documentation or a devlog, or post it on social media to share progress. Game developers often export GIFs of new characters for store pages and community posts, because a moving preview explains the game faster than a still screenshot. Teachers and students use sprite GIFs to learn how animation timing works, changing the FPS and watching the same frames feel lazy, natural or frantic.</p>
 <p>Because the GIF is made locally, unreleased game art, client work and personal drawings stay private. There is no upload queue, no account, no watermark and no limit on how many GIFs you make. If the result is not right, change a setting and press Make GIF again. The sheet on your device is never modified, so your original artwork remains exactly as it was.</p>
 <table><thead><tr><th>Sheet size</th><th>Example grid</th><th>Frame size</th><th>Typical use</th></tr></thead><tbody>
@@ -214,7 +218,7 @@
 <tr><td>2048 x 2048 px</td><td>8 columns, 8 rows</td><td>256 x 256 px</td><td>Large detailed sprite atlas</td></tr>
 </tbody></table>
 </section>
-<section><h2>Troubleshooting sprite sheet slicing</h2>
+<section><h2>Troubleshooting sprite sheet slicing, rows, columns and offsets</h2>
 <table><thead><tr><th>Problem</th><th>Likely cause</th><th>Fix</th></tr></thead><tbody>
 <tr><td>Frames show parts of two poses</td><td>Wrong column count or spacing not entered</td><td>Recount columns, then set spacing in More Options</td></tr>
 <tr><td>Character drifts sideways</td><td>Margin around the sheet edge</td><td>Enter the margin in pixels</td></tr>
@@ -238,8 +242,8 @@
 <div><strong>GIF Maker from Sprite Sheet</strong><br>By <a href="https://akshaypimple459.github.io/" rel="author nofollow noopener">Akshay Pimple</a></div>
 <nav><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/disclaimer/">Disclaimer</a><a href="/terms/">Terms</a></nav>
 </div></div></footer>
-<nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/png-sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animate</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>About</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></nav>
+<nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animate</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>About</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Loaded", "day": "Day", "night": "Night", "framesWord": "frames", "loadedStatus": "Sprite sheet loaded. Check the preview, then press Make GIF.", "loading": "Loading sprite sheet in your browser...", "done": "Done. Your GIF is ready to download.", "doneShort": "GIF ready", "onlyImage": "Please choose an image file (PNG, JPG, WebP, GIF or BMP).", "decodeError": "Could not read this image. It may be damaged or not a real image file.", "making": "Making your GIF in your browser...", "makeError": "Could not make the GIF. Try fewer frames or a smaller output size."};</script>
-<script src="/assets/app.js?v=e2c50014" defer></script>
+<script src="/assets/app.js?v=e17369ab" defer></script>
 </body>
 </html>
