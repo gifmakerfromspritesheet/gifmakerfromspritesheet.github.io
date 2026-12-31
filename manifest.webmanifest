@@ -1,0 +1,15 @@
+{
+  "name": "GIF Maker from Sprite Sheet",
+  "short_name": "Sprite GIF",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ff",
+  "theme_color": "#3b1470",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créateur de GIF depuis une feuille de sprites gratuit</title>
+<meta name="description" content="Transformez une feuille de sprites en GIF animé gratuit dans votre navigateur. Colonnes, lignes et vitesse, aperçu en direct, sans envoi.">
+<link rel="canonical" href="https://gifmakerfromspritesheet.github.io/fr/">
+<link rel="alternate" hreflang="en" href="https://gifmakerfromspritesheet.github.io/">
+<link rel="alternate" hreflang="es" href="https://gifmakerfromspritesheet.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://gifmakerfromspritesheet.github.io/pt/">
+<link rel="alternate" hreflang="fr" href="https://gifmakerfromspritesheet.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://gifmakerfromspritesheet.github.io/de/">
+<link rel="alternate" hreflang="it" href="https://gifmakerfromspritesheet.github.io/it/">
+<link rel="alternate" hreflang="nl" href="https://gifmakerfromspritesheet.github.io/nl/">
+<link rel="alternate" hreflang="pl" href="https://gifmakerfromspritesheet.github.io/pl/">
+<link rel="alternate" hreflang="sv" href="https://gifmakerfromspritesheet.github.io/sv/">
+<link rel="alternate" hreflang="no" href="https://gifmakerfromspritesheet.github.io/no/">
+<link rel="alternate" hreflang="da" href="https://gifmakerfromspritesheet.github.io/da/">
+<link rel="alternate" hreflang="cs" href="https://gifmakerfromspritesheet.github.io/cs/">
+<link rel="alternate" hreflang="ro" href="https://gifmakerfromspritesheet.github.io/ro/">
+<link rel="alternate" hreflang="uk" href="https://gifmakerfromspritesheet.github.io/uk/">
+<link rel="alternate" hreflang="ru" href="https://gifmakerfromspritesheet.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://gifmakerfromspritesheet.github.io/tr/">
+<link rel="alternate" hreflang="ar" href="https://gifmakerfromspritesheet.github.io/ar/">
+<link rel="alternate" hreflang="id" href="https://gifmakerfromspritesheet.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://gifmakerfromspritesheet.github.io/ms/">
+<link rel="alternate" hreflang="vi" href="https://gifmakerfromspritesheet.github.io/vi/">
+<link rel="alternate" hreflang="th" href="https://gifmakerfromspritesheet.github.io/th/">
+<link rel="alternate" hreflang="tl" href="https://gifmakerfromspritesheet.github.io/tl/">
+<link rel="alternate" hreflang="ja" href="https://gifmakerfromspritesheet.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://gifmakerfromspritesheet.github.io/ko/">
+<link rel="alternate" hreflang="zh" href="https://gifmakerfromspritesheet.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://gifmakerfromspritesheet.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Créateur de GIF depuis une feuille de sprites gratuit">
+<meta property="og:description" content="Transformez une feuille de sprites en GIF animé gratuit dans votre navigateur. Colonnes, lignes et vitesse, aperçu en direct, sans envoi.">
+<meta property="og:url" content="https://gifmakerfromspritesheet.github.io/fr/">
+<meta property="og:image" content="https://gifmakerfromspritesheet.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
+
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="/fr/"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="3" width="9" height="9" rx="2" fill="#6d28d9"/><rect x="13" y="3" width="9" height="9" rx="2" fill="#c2185b"/><rect x="2" y="14" width="9" height="9" rx="2" fill="#f59e0b"/><path d="M16 15.5l6 3.5-6 3.5z" fill="#0d9488"/></svg><span>GIF Maker from Sprite Sheet</span></a>
+<nav class="main-nav" id="main-nav">
+<a href="/sprite-sheet-to-gif/">Sprite en GIF</a>
+<a href="/png-sprite-sheet-to-gif/">Sprite PNG</a>
+<a href="/about/">À propos</a>
+<a href="/contact/">Contact</a>
+</nav>
+<select id="lang-select" aria-label="Langue"><option value="en">EN</option><option value="es">ES</option><option value="pt">PT</option><option value="fr" selected>FR</option><option value="de">DE</option><option value="it">IT</option><option value="nl">NL</option><option value="pl">PL</option><option value="sv">SV</option><option value="no">NO</option><option value="da">DA</option><option value="cs">CS</option><option value="ro">RO</option><option value="uk">UK</option><option value="ru">RU</option><option value="tr">TR</option><option value="ar">AR</option><option value="id">ID</option><option value="ms">MS</option><option value="vi">VI</option><option value="th">TH</option><option value="tl">TL</option><option value="ja">JA</option><option value="ko">KO</option><option value="zh">ZH</option></select>
+<button id="theme-toggle" type="button">Nuit</button>
+<button id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+</header>
+<nav class="mobile-page-strip"><a href="/sprite-sheet-to-gif/">Feuille de sprites en GIF</a><a href="/png-sprite-sheet-to-gif/">Feuille de sprites PNG en GIF</a><a href="/animated-sprite-maker/">Créateur de sprites animés</a><a href="/sprite-sheet-animator/">Animateur de feuille de sprites</a><a href="/gif-from-sprite-sheet-online/">GIF de feuille de sprites en ligne</a></nav>
+<main>
+<div class="hero"><div class="wrap"><h1>Créateur de GIF à partir d&#x27;une feuille de sprites</h1><p>Transformez une seule image de feuille de sprites en un GIF animé fluide en quelques secondes. Tout fonctionne dans votre navigateur, donc votre art ne quitte jamais votre appareil.</p><span class="trust-pill">100% privé, zéro envoi</span></div></div>
+
+<div class="wrap"><div class="tool-card">
+<div class="tool-grid">
+<div>
+<div class="dropzone" id="dropzone">
+<strong>Déposez votre feuille de sprites ici</strong>
+<span>PNG, JPG, WebP, GIF ou BMP. Vous pouvez aussi coller avec Ctrl+V</span>
+<button class="btn" id="open-btn" type="button">Ouvrir la feuille de sprites</button>
+<button class="quiet" id="sample-btn" type="button">Essayer un exemple</button>
+<input type="file" id="file-input" accept="image/*" hidden>
+<input type="file" id="replace-input" accept="image/*" hidden>
+</div>
+<div class="loaded-info" id="loaded-info">
+<img id="sheet-thumb" alt="">
+<div class="file-meta"><strong><span id="file-name"></span><span class="loaded-badge">&#10003; Chargé</span></strong>
+<span id="file-meta"></span></div>
+<div class="loaded-btns">
+<button class="btn secondary small" id="replace-btn" type="button">Remplacer</button>
+<button class="quiet" id="remove-btn" type="button">Retirer</button>
+</div>
+</div>
+<div class="beginner-row">
+<label for="cols">Colonnes<input type="number" id="cols" min="1" max="64" value="4"></label>
+<label for="rows">Lignes<input type="number" id="rows" min="1" max="64" value="2"></label>
+<label for="fps">Vitesse: <span id="fps-value">12 FPS</span><input type="range" id="fps" min="1" max="30" value="12"></label>
+</div>
+<p class="frame-info" id="frame-info"></p>
+<div class="tool-actions">
+<button class="btn" id="make-btn" type="button" disabled>Créer le GIF</button>
+<button class="quiet" id="reset-btn" type="button">Réinitialiser</button>
+</div>
+<details class="easy-details"><summary>Plus d&#x27;options</summary>
+<div class="option-row">
+<label for="frame-w">Largeur d&#x27;image px (0 = auto)</label><input type="number" id="frame-w" min="0" max="10000" value="0">
+<label for="frame-h">Hauteur d&#x27;image px (0 = auto)</label><input type="number" id="frame-h" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="margin">Marge px</label><input type="number" id="margin" min="0" max="10000" value="0">
+<label for="spacing">Espacement px</label><input type="number" id="spacing" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="start-frame">Image de début</label><input type="number" id="start-frame" min="1" max="4096" value="1">
+<label for="end-frame">Image de fin</label><input type="number" id="end-frame" min="1" max="4096" value="8">
+</div>
+<div class="option-row">
+<label for="loop-count">Boucle</label>
+<select id="loop-count"><option value="forever">Boucler toujours</option><option value="once">Lire une fois</option><option value="3">3 fois</option><option value="5">5 fois</option><option value="10">10 fois</option></select>
+<label for="output-scale">Taille de sortie</label>
+<select id="output-scale"><option value="0.5">Moitié de la taille</option><option value="1" selected>Taille originale</option><option value="2">Taille 2x</option><option value="3">Taille 3x</option></select>
+</div>
+<div class="option-row">
+<label for="bg-mode">Arrière-plan</label>
+<select id="bg-mode"><option value="transparent">Transparent</option><option value="color">Couleur unie</option></select>
+<input type="color" id="bg-color" value="#ffffff" aria-label="Couleur unie">
+<label for="play-order">Ordre de lecture</label>
+<select id="play-order"><option value="normal">Normal</option><option value="reverse">Inverse</option><option value="pingpong">Aller-retour</option></select>
+</div>
+</details>
+<p class="status" id="status" role="status"></p>
+</div>
+<div class="result-panel">
+<h2>Aperçu en direct et votre GIF</h2>
+<p class="result-empty" id="preview-empty">Votre aperçu animé apparaîtra ici après le chargement d&#x27;une feuille de sprites.</p>
+<div class="preview-box"><canvas id="preview-canvas" width="160" height="120"></canvas></div>
+<img id="result-img" alt="GIF">
+<p class="status" id="result-meta"></p>
+<a class="btn" id="download-btn" href="#" download="sprite.gif" style="display:none">Télécharger le GIF</a>
+</div>
+</div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="wrap">
+<section><h2>Qu&#x27;est-ce qu&#x27;une feuille de sprites ?</h2><p>Une feuille de sprites est une seule image qui contient de nombreuses petites images, appelées images ou sprites, disposées dans une grille nette de colonnes et de lignes. Les développeurs de jeux et les animateurs utilisent des feuilles de sprites parce qu&#x27;un seul fichier est plus facile à charger, à partager et à gérer que des dizaines d&#x27;images séparées. Un personnage qui marche, une pièce qui tourne, un effet d&#x27;explosion ou une icône qui clignote peuvent tous vivre dans une seule feuille, chaque cellule contenant une étape du mouvement. Pour voir l&#x27;animation, les images doivent être affichées les unes après les autres à une vitesse régulière, ce qui est exactement ce que fait un GIF animé. Cet outil découpe votre feuille en images, les lit dans l&#x27;ordre et enregistre le résultat sous forme de fichier GIF standard qui fonctionne dans les navigateurs, les applications de discussion, les documents et les prototypes de jeux.</p></section>
+<section><h2>Comment créer un GIF à partir d&#x27;une feuille de sprites</h2><ol class="steps"><li>Ouvrez, déposez ou collez votre image de feuille de sprites dans la zone ci-dessus. Les fichiers PNG avec transparence fonctionnent le mieux, mais les feuilles JPG, WebP, GIF et BMP sont aussi acceptées. Vous pouvez aussi appuyer sur Essayer un exemple pour voir l&#x27;outil fonctionner avec une feuille de balle rebondissante.</li><li>Définissez le nombre de colonnes et de lignes pour que chaque image tienne dans sa propre cellule, puis réglez la vitesse en images par seconde. L&#x27;aperçu en direct se met à jour instantanément, donc vous pouvez voir l&#x27;animation pendant que vous ajustez la grille. Si les images semblent décalées, ouvrez Plus d&#x27;options et définissez la marge, l&#x27;espacement ou la taille exacte de l&#x27;image.</li><li>Appuyez sur Créer le GIF, puis téléchargez le GIF animé terminé. Tout le processus se déroule dans votre navigateur, donc rien n&#x27;est envoyé, aucun compte n&#x27;est nécessaire et le GIF ne porte aucun filigrane.</li></ol></section>
+<section><h2>Pourquoi utiliser ce créateur de GIF de feuille de sprites</h2><div class="cards">
+<div class="card"><h3>Privé par conception</h3><p>Votre feuille de sprites est découpée et encodée localement dans votre navigateur. Rien n&#x27;est envoyé, rien n&#x27;est stocké sur un serveur et il n&#x27;y a aucun suivi de votre art ni de vos ressources de jeu.</p></div>
+<div class="card"><h3>Aperçu en direct pendant l&#x27;édition</h3><p>Les colonnes, les lignes, la vitesse, la plage d&#x27;images et l&#x27;ordre de lecture mettent tous à jour l&#x27;aperçu animé instantanément. Vous voyez exactement à quoi ressemblera le GIF avant de le télécharger.</p></div>
+<div class="card"><h3>Prise en charge de l&#x27;arrière-plan transparent</h3><p>Les feuilles de sprites PNG gardent leur transparence dans le GIF, ce qui est parfait pour les sprites de jeux, les autocollants et les superpositions. Vous pouvez aussi placer l&#x27;animation sur un arrière-plan de couleur unie.</p></div>
+</div></section>
+<section><h2>Choisir les colonnes, les lignes et la vitesse</h2><p>La grille doit correspondre à la façon dont la feuille a été dessinée. Si un cycle de marche d&#x27;un personnage compte huit poses côte à côte, la feuille a huit colonnes et une ligne. Si les poses passent sur une deuxième ligne, comptez à la fois les colonnes et les lignes. Quand l&#x27;outil charge une feuille avec des espaces transparents nets entre les images, il devine la grille pour vous, mais vous devez toujours la confirmer avec l&#x27;aperçu. La vitesse se mesure en images par seconde, souvent abrégé en FPS. Les mouvements lents comme une icône qui clignote sont beaux de 4 à 8 FPS. Les cycles de marche et de course semblent généralement naturels de 10 à 16 FPS. Les effets très rapides peuvent utiliser 20 FPS ou plus, bien que le temps du GIF fonctionne en centièmes de seconde, donc les fréquences d&#x27;images extrêmement élevées sont arrondies. Si l&#x27;animation semble saccadée, l&#x27;ordre des images ou la grille est généralement en cause plutôt que la vitesse. Si elle semble fluide mais précipitée, baissez les FPS petit à petit jusqu&#x27;à ce que le mouvement semble juste.</p></section>
+<section><h2>Taille d&#x27;image, marge et espacement</h2><p>La plupart des feuilles de sprites se divisent de façon égale, donc la largeur de l&#x27;image est simplement la largeur de la feuille divisée par le nombre de colonnes. Certaines feuilles incluent une marge autour du bord ou un espacement, aussi appelé remplissage ou gouttière, entre les images. Si votre aperçu montre des morceaux d&#x27;images voisines ou si le personnage dérive sur le côté, ouvrez Plus d&#x27;options et entrez la marge et l&#x27;espacement en pixels. Vous pouvez aussi saisir une largeur et une hauteur exactes d&#x27;image quand la feuille utilise des cellules de taille fixe, comme des sprites de 32 par 32 ou 64 par 64 pixels, avec un espace vide supplémentaire au bord. Le nombre d&#x27;images et la taille de sortie sont affichés sous les champs, donc vous pouvez confirmer le découpage avant de créer le GIF. Réussir la grille compte plus que tout autre réglage, parce qu&#x27;un décalage d&#x27;un pixel se répète dans chaque image et fait osciller toute l&#x27;animation.</p></section>
+
+<section><h2>Référence de grille et de vitesse</h2>
+<table><thead><tr><th>Images</th><th>À 8 FPS</th><th>À 12 FPS</th><th>À 24 FPS</th></tr></thead><tbody>
+<tr><td>4 images</td><td>0.5 secondes</td><td>0.33 secondes</td><td>0.17 secondes</td></tr>
+<tr><td>8 images</td><td>1 seconde</td><td>0.67 secondes</td><td>0.33 secondes</td></tr>
+<tr><td>12 images</td><td>1.5 secondes</td><td>1 seconde</td><td>0.5 secondes</td></tr>
+<tr><td>24 images</td><td>3 secondes</td><td>2 secondes</td><td>1 seconde</td></tr>
+<tr><td>48 images</td><td>6 secondes</td><td>4 secondes</td><td>2 secondes</td></tr>
+</tbody></table>
+<table><thead><tr><th>Taille d'image</th><th>Pixels par image</th><th>Bon pour</th></tr></thead><tbody>
+<tr><td>32 x 32 px</td><td>1,024</td><td>Sprites et icônes rétro en pixels</td></tr>
+<tr><td>64 x 64 px</td><td>4,096</td><td>Petits personnages de jeu et autocollants</td></tr>
+<tr><td>128 x 128 px</td><td>16,384</td><td>Sprites et effets détaillés</td></tr>
+<tr><td>256 x 256 px</td><td>65,536</td><td>Grands aperçus et pages de boutique</td></tr>
+<tr><td>512 x 512 px</td><td>262,144</td><td>Animations de vitrine, fichiers plus grands</td></tr>
+</tbody></table>
+</section>
+
+<section class="faq"><h2>Questions fréquentes</h2>
+<details><summary>Quels formats d&#x27;image puis-je utiliser comme feuille de sprites ?</summary><p>Les images PNG, JPG, WebP, GIF et BMP sont acceptées. Le PNG est recommandé parce qu&#x27;il garde des bords nets et la transparence. Les feuilles JPG fonctionnent, mais les artefacts de compression autour du sprite peuvent sembler sales dans le GIF.</p></details>
+<details><summary>Ma feuille de sprites est-elle envoyée sur un serveur ?</summary><p>Non. Le découpage, l&#x27;aperçu et l&#x27;encodage du GIF se déroulent dans votre navigateur. Vous pouvez le tester en chargeant la page, en coupant votre connexion internet et en créant un GIF hors ligne.</p></details>
+<details><summary>Le GIF peut-il garder un arrière-plan transparent ?</summary><p>Oui. Si votre feuille a de la transparence et que l&#x27;option d&#x27;arrière-plan est sur Transparent, le GIF garde les pixels transparents. La transparence du GIF est soit totalement claire, soit totalement solide, donc les ombres douces semi-transparentes deviennent solides ou claires.</p></details>
+<details><summary>Combien d&#x27;images le GIF peut-il avoir ?</summary><p>Il n&#x27;y a pas de limite fixe d&#x27;images. La limite pratique est la mémoire de votre appareil et la taille finale du fichier. Les feuilles avec quelques centaines de petites images sont normalement sans problème, tandis que de très grandes images produisent de gros fichiers GIF.</p></details>
+</section>
+
+<section><h2>Les feuilles de sprites dans les jeux, les applications et le web</h2>
+<p>Les feuilles de sprites font partie du développement de jeux depuis des décennies. Les anciennes consoles stockaient les poses des personnages dans la mémoire de tuiles, et les moteurs 2D modernes chargent toujours un atlas de textures au lieu de centaines de petits fichiers, parce que moins de fichiers signifie un chargement plus rapide et un dessin plus fluide. Les développeurs indépendants dessinent des cycles de marche, des animations d'attaque, des poses au repos et des effets sous forme de feuilles, puis les découpent dans leur moteur. Les designers utilisent la même idée pour les ensembles d'icônes, les packs d'emoji et les animations de chargement. Une feuille est aussi la façon la plus simple de partager une animation avec une autre personne, parce que tout le mouvement voyage dans un fichier image ordinaire que tout le monde peut ouvrir.</p>
+<p>Transformer cette feuille en GIF rend l'animation visible partout. Un GIF se lit tout seul dans un navigateur, dans les applications de discussion, dans les documents, dans les rapports de bogues et dans les publications sur les réseaux sociaux, sans moteur, sans code et sans visionneuse spéciale. Cela rend les GIF parfaits pour montrer à un coéquipier comment un personnage bouge, publier une mise à jour de progrès, documenter un bogue d'animation ou prévisualiser un autocollant avant qu'il entre dans un pack. Ce créateur relie les deux mondes : votre feuille de sprites de production entre, et un GIF animé partageable sort, sans installer de logiciel ni envoyer votre art à un inconnu.</p>
+<h3>Dispositions courantes de feuilles de sprites</h3>
+<ul>
+<li>Bande sur une seule ligne : toutes les images côte à côte, par exemple 8 colonnes et 1 ligne pour un cycle de marche.</li>
+<li>Bande sur une seule colonne : images empilées verticalement, courant pour les effets de chute ou de montée.</li>
+<li>Feuille en grille : plusieurs lignes, souvent une ligne par direction, comme bas, gauche, droite et haut.</li>
+<li>Feuille atlas : de nombreux sprites différents regroupés, où chaque animation n'utilise qu'une partie de la feuille.</li>
+<li>Feuille avec remplissage : images séparées par un espacement ou entourées d'une marge pour éviter les débordements entre cellules.</li>
+</ul>
+<p>Pour une feuille en grille avec une direction par ligne, utilisez les options d'image de début et de fin pour exporter une ligne à la fois. Pour un atlas, définissez la largeur et la hauteur exactes de l'image pour que le découpage corresponde à la taille de cellule utilisée par l'artiste. L'aperçu en direct montre toujours le résultat de vos choix, donc expérimenter ne coûte rien.</p>
+</section>
+<section><h2>Obtenir une animation fluide et propre</h2>
+<p>La fluidité vient de trois choses : un découpage correct, une fréquence d'images raisonnable et un contenu d'images cohérent. Un découpage correct signifie que chaque cellule contient exactement une pose, centrée de la même façon. Si le personnage saute à gauche et à droite dans l'aperçu, les colonnes sont probablement fausses ou la feuille a un espacement qui doit être saisi dans Plus d'options. Si le haut de la tête est coupé dans certaines images, vérifiez les lignes et la hauteur de l'image. Une erreur d'un pixel est facile à manquer dans une image fixe mais très visible en mouvement, donc regardez l'aperçu pendant quelques boucles avant de télécharger.</p>
+<p>La fréquence d'images contrôle la sensation du mouvement. L'animation traditionnelle dessinée à la main utilise souvent 12 dessins par seconde, et de nombreux cycles de marche en pixel art sont plus beaux entre 8 et 14 FPS. Les effets comme les explosions et les étincelles peuvent aller plus vite, tandis que les animations douces au repos, les clignotements et les icônes flottantes sont plus beaux lentement. Les délais d'image du GIF sont stockés en centièmes de seconde, donc 12 FPS devient un délai d'environ 8 centièmes, et la vitesse réelle de lecture est proche de celle que vous avez choisie. Les très petits délais sous 2 centièmes sont arrondis vers le haut par la plupart des navigateurs, ce qui explique pourquoi les réglages de FPS extrêmement élevés cessent de rendre le GIF plus rapide.</p>
+<table><thead><tr><th>Vitesse</th><th>Délai par image</th><th>Bon pour</th></tr></thead><tbody>
+<tr><td>4 FPS</td><td>25 centièmes</td><td>Icônes qui clignotent, pulsations lentes, boucles simples de deux images</td></tr>
+<tr><td>8 FPS</td><td>13 centièmes</td><td>Poses au repos en pixel art, flottement doux, mouvement de style rétro</td></tr>
+<tr><td>12 FPS</td><td>8 centièmes</td><td>Cycles de marche, animation de personnages, temps classique de dessin animé</td></tr>
+<tr><td>16 FPS</td><td>6 centièmes</td><td>Course, attaques rapides, effets fluides</td></tr>
+<tr><td>24 FPS</td><td>4 centièmes</td><td>Effets très rapides et fluidité presque vidéo</td></tr>
+</tbody></table>
+<p>Un contenu cohérent compte aussi. Si une image de la feuille est vide, le GIF clignotera. Si la dernière image répète la première, la boucle semblera se mettre en pause. Utilisez la plage d'image de début et de fin pour couper les cellules vides ou en double aux bords de la feuille. L'ordre aller-retour lit les images en avant puis en arrière, ce qui convient aux mouvements de rebond, de balancement et de respiration qui ne doivent pas revenir brusquement au début. L'ordre inverse est utile quand une feuille a été dessinée dans la direction opposée au mouvement que vous voulez.</p>
+</section>
+<section><h2>Transparence, couleurs et taille du fichier GIF</h2>
+<p>Le GIF est un format ancien avec des limites nettes. Chaque GIF peut afficher au maximum 256 couleurs, et la transparence est une seule couleur totalement transparente plutôt qu'un alpha doux. Le pixel art et l'illustration plate tiennent généralement facilement dans 256 couleurs, donc le résultat semble identique à la feuille. L'art photographique ou très ombré a beaucoup plus de couleurs, donc l'encodeur doit choisir une palette qui représente l'image aussi bien que possible, et les dégradés doux peuvent montrer des bandes. Cet outil construit une palette partagée à partir de toutes les images, ce qui garde les couleurs stables pendant l'animation au lieu de changer entre les images. Si votre sprite utilise des ombres douces ou des effets de lueur avec des pixels semi-transparents, ces pixels deviennent solides ou transparents dans le GIF. Placer l'animation sur une couleur d'arrière-plan unie semble souvent plus propre pour ce type d'art.</p>
+<p>La taille du fichier augmente avec la taille de l'image, le nombre d'images et le détail des couleurs. Un personnage de 64 par 64 pixels avec 8 images crée un GIF minuscule, tandis qu'une animation de 512 par 512 avec 60 images peut atteindre plusieurs mégaoctets. Pour garder le fichier petit, utilisez la plus petite taille de sortie qui semble encore nette, coupez les images inutilisées avec les options de plage et évitez le bruit photographique dans la feuille. L'option de taille de sortie peut réduire les dimensions de moitié pour les applications de discussion ou les doubler et les tripler avec des pixels nets pour le pixel art qui semblerait sinon trop petit. La taille terminée est affichée à côté du bouton de téléchargement, donc vous pouvez ajuster et refaire le GIF jusqu'à ce qu'il respecte votre limite.</p>
+<ul>
+<li>Utilisez des feuilles PNG pour des bords nets et la transparence. La compression JPG ajoute du bruit qui gonfle la taille du GIF.</li>
+<li>Coupez les images vides. Chaque image supplémentaire ajoute des octets même quand rien ne bouge.</li>
+<li>Préférez les couleurs plates aux dégradés quand vous dessinez des sprites destinés à l'exportation en GIF.</li>
+<li>Redimensionnez le pixel art par des nombres entiers comme 2x ou 3x pour garder les pixels nets et carrés.</li>
+<li>Bouclez toujours pour les autocollants et les icônes, lisez une fois pour les effets uniques, ou définissez un nombre de répétitions pour les présentations.</li>
+</ul>
+</section>
+<section><h2>Utiliser votre GIF partout</h2>
+<p>Une fois téléchargé, le GIF se comporte comme tout autre fichier image avec un mouvement intégré. Déposez-le dans une discussion pour montrer une animation, joignez-le à un rapport de bogue pour qu'un développeur voie le problème exact, intégrez-le dans une documentation ou un journal de développement, ou publiez-le sur les réseaux sociaux pour partager vos progrès. Les développeurs de jeux exportent souvent des GIF de nouveaux personnages pour les pages de boutique et les publications de communauté, parce qu'un aperçu en mouvement explique le jeu plus vite qu'une capture fixe. Les enseignants et les élèves utilisent des GIF de sprites pour apprendre comment fonctionne le temps d'animation, en changeant les FPS et en voyant les mêmes images sembler paresseuses, naturelles ou frénétiques.</p>
+<p>Comme le GIF est créé localement, l'art de jeux non publiés, le travail pour des clients et les dessins personnels restent privés. Il n'y a pas de file d'envoi, pas de compte, pas de filigrane et pas de limite sur le nombre de GIF que vous créez. Si le résultat n'est pas juste, changez un réglage et appuyez à nouveau sur Créer le GIF. La feuille sur votre appareil n'est jamais modifiée, donc votre art original reste exactement comme il était.</p>
+<table><thead><tr><th>Taille de feuille</th><th>Grille d'exemple</th><th>Taille d'image</th><th>Usage typique</th></tr></thead><tbody>
+<tr><td>256 x 32 px</td><td>8 colonnes, 1 ligne</td><td>32 x 32 px</td><td>Cycle de marche de petit personnage en pixels</td></tr>
+<tr><td>512 x 512 px</td><td>4 colonnes, 4 lignes</td><td>128 x 128 px</td><td>Feuille de personnage en quatre directions</td></tr>
+<tr><td>1024 x 256 px</td><td>8 colonnes, 2 lignes</td><td>128 x 128 px</td><td>Animations d'attaque et au repos ensemble</td></tr>
+<tr><td>768 x 128 px</td><td>6 colonnes, 1 ligne</td><td>128 x 128 px</td><td>Bande d'effet d'explosion ou de magie</td></tr>
+<tr><td>2048 x 2048 px</td><td>8 colonnes, 8 lignes</td><td>256 x 256 px</td><td>Grand atlas de sprites détaillé</td></tr>
+</tbody></table>
+</section>
+<section><h2>Dépannage du découpage de feuilles de sprites</h2>
+<table><thead><tr><th>Problème</th><th>Cause probable</th><th>Correction</th></tr></thead><tbody>
+<tr><td>Les images montrent des parties de deux poses</td><td>Mauvais nombre de colonnes ou espacement non saisi</td><td>Recomptez les colonnes, puis définissez l'espacement dans Plus d'options</td></tr>
+<tr><td>Le personnage dérive sur le côté</td><td>Marge autour du bord de la feuille</td><td>Entrez la marge en pixels</td></tr>
+<tr><td>L'animation clignote vide</td><td>Cellules vides incluses dans la plage</td><td>Définissez l'image de début et de fin pour sauter les vides</td></tr>
+<tr><td>La boucle semble se mettre en pause</td><td>Première image répétée à la fin</td><td>Réduisez l'image de fin de un</td></tr>
+<tr><td>Les couleurs semblent en bandes</td><td>Plus de 256 couleurs dans l'art</td><td>Utilisez des couleurs plus plates ou une taille de sortie plus petite</td></tr>
+<tr><td>L'ombre douce semble dure</td><td>Le GIF n'a pas de semi-transparence</td><td>Choisissez une couleur d'arrière-plan unie</td></tr>
+<tr><td>Le fichier GIF est très grand</td><td>Grandes images ou nombreuses images</td><td>Réduisez la taille de sortie de moitié et coupez des images</td></tr>
+</tbody></table>
+<p>Si l'aperçu semble toujours faux, ouvrez la feuille dans n'importe quelle visionneuse d'images et zoomez. Comptez les poses, cherchez les bordures vides et vérifiez si les images se touchent ou ont des espaces. La plupart des problèmes de découpage deviennent évidents à fort zoom, et la correction est généralement un seul nombre dans les champs de grille, de marge ou d'espacement.</p>
+</section>
+<section class="faq"><h2>Plus de questions sur les GIF de feuilles de sprites</h2>
+<details><summary>Quelle est la différence entre une feuille de sprites et un GIF ?</summary><p>Une feuille de sprites est une image fixe qui contient chaque image dans une grille. Elle ne bouge pas toute seule, mais les moteurs de jeux la découpent pendant le jeu. Un GIF est un fichier d'animation qui stocke les images en séquence avec un temps, donc il se lit automatiquement dans les navigateurs et les applications de discussion. Cet outil convertit la feuille en GIF en découpant la grille et en encodant les images dans l'ordre.</p></details>
+<details><summary>Pourquoi mon GIF semble-t-il flou ou pixellisé ?</summary><p>Le pixel art est censé sembler pixellisé, et redimensionner par 2x ou 3x garde ces pixels nets. Le flou vient généralement d'une feuille JPG, d'un redimensionnement par une fraction ou d'une feuille déjà petite. Partez du PNG original en pleine taille, utilisez un redimensionnement par nombres entiers et le GIF correspondra à l'art source.</p></details>
+<details><summary>Puis-je exporter seulement une partie d'une grande feuille ?</summary><p>Oui. Définissez les colonnes et les lignes pour toute la grille, puis utilisez les options d'image de début et de fin pour choisir la plage que vous voulez. C'est la façon normale d'exporter une ligne de direction d'une feuille de personnage en quatre directions, ou un effet d'un atlas.</p></details>
+<details><summary>L'outil fonctionne-t-il sur les téléphones et les tablettes ?</summary><p>Oui. Le créateur fonctionne dans les navigateurs mobiles modernes, et la mise en page s'adapte aux petits écrans avec l'aperçu et le bouton de téléchargement près des champs. Les grandes feuilles sont limitées par la mémoire de l'appareil, donc sur un téléphone plus ancien, il peut aider d'utiliser une feuille plus petite ou moins d'images.</p></details>
+</section>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><strong>GIF Maker from Sprite Sheet</strong><br>Par <a href="https://akshaypimple459.github.io/" rel="author nofollow noopener">Akshay Pimple</a></div>
+<nav><a href="/about/">À propos</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Politique de confidentialité</a><a href="/disclaimer/">Avertissement</a><a href="/terms/">Conditions</a></nav>
+</div></div></footer>
+<nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Accueil</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/png-sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animer</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Infos</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></nav>
+<script>window.TOOL_TEXT={"loaded": "Chargé", "day": "Jour", "night": "Nuit", "framesWord": "images", "loadedStatus": "Feuille de sprites chargée. Vérifiez l'aperçu, puis appuyez sur Créer le GIF.", "loading": "Chargement de la feuille de sprites dans votre navigateur...", "done": "Terminé. Votre GIF est prêt à télécharger.", "doneShort": "GIF prêt", "onlyImage": "Choisissez un fichier image (PNG, JPG, WebP, GIF ou BMP).", "decodeError": "Impossible de lire cette image. Elle est peut-être endommagée ou ce n'est pas un vrai fichier image.", "making": "Création de votre GIF dans votre navigateur...", "makeError": "Impossible de créer le GIF. Essayez moins d'images ou une taille de sortie plus petite."};</script>
+<script src="/assets/app.js?v=e2c50014" defer></script>
+</body>
+</html>

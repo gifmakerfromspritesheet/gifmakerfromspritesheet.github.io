@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creador de GIF desde hoja de sprites gratis</title>
+<meta name="description" content="Convierte una hoja de sprites en un GIF animado gratis en tu navegador. Columnas, filas y velocidad, vista previa en vivo, sin subir nada.">
+<link rel="canonical" href="https://gifmakerfromspritesheet.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://gifmakerfromspritesheet.github.io/">
+<link rel="alternate" hreflang="es" href="https://gifmakerfromspritesheet.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://gifmakerfromspritesheet.github.io/pt/">
+<link rel="alternate" hreflang="fr" href="https://gifmakerfromspritesheet.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://gifmakerfromspritesheet.github.io/de/">
+<link rel="alternate" hreflang="it" href="https://gifmakerfromspritesheet.github.io/it/">
+<link rel="alternate" hreflang="nl" href="https://gifmakerfromspritesheet.github.io/nl/">
+<link rel="alternate" hreflang="pl" href="https://gifmakerfromspritesheet.github.io/pl/">
+<link rel="alternate" hreflang="sv" href="https://gifmakerfromspritesheet.github.io/sv/">
+<link rel="alternate" hreflang="no" href="https://gifmakerfromspritesheet.github.io/no/">
+<link rel="alternate" hreflang="da" href="https://gifmakerfromspritesheet.github.io/da/">
+<link rel="alternate" hreflang="cs" href="https://gifmakerfromspritesheet.github.io/cs/">
+<link rel="alternate" hreflang="ro" href="https://gifmakerfromspritesheet.github.io/ro/">
+<link rel="alternate" hreflang="uk" href="https://gifmakerfromspritesheet.github.io/uk/">
+<link rel="alternate" hreflang="ru" href="https://gifmakerfromspritesheet.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://gifmakerfromspritesheet.github.io/tr/">
+<link rel="alternate" hreflang="ar" href="https://gifmakerfromspritesheet.github.io/ar/">
+<link rel="alternate" hreflang="id" href="https://gifmakerfromspritesheet.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://gifmakerfromspritesheet.github.io/ms/">
+<link rel="alternate" hreflang="vi" href="https://gifmakerfromspritesheet.github.io/vi/">
+<link rel="alternate" hreflang="th" href="https://gifmakerfromspritesheet.github.io/th/">
+<link rel="alternate" hreflang="tl" href="https://gifmakerfromspritesheet.github.io/tl/">
+<link rel="alternate" hreflang="ja" href="https://gifmakerfromspritesheet.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://gifmakerfromspritesheet.github.io/ko/">
+<link rel="alternate" hreflang="zh" href="https://gifmakerfromspritesheet.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://gifmakerfromspritesheet.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Creador de GIF desde hoja de sprites gratis">
+<meta property="og:description" content="Convierte una hoja de sprites en un GIF animado gratis en tu navegador. Columnas, filas y velocidad, vista previa en vivo, sin subir nada.">
+<meta property="og:url" content="https://gifmakerfromspritesheet.github.io/es/">
+<meta property="og:image" content="https://gifmakerfromspritesheet.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
+
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="/es/"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="3" width="9" height="9" rx="2" fill="#6d28d9"/><rect x="13" y="3" width="9" height="9" rx="2" fill="#c2185b"/><rect x="2" y="14" width="9" height="9" rx="2" fill="#f59e0b"/><path d="M16 15.5l6 3.5-6 3.5z" fill="#0d9488"/></svg><span>GIF Maker from Sprite Sheet</span></a>
+<nav class="main-nav" id="main-nav">
+<a href="/sprite-sheet-to-gif/">Sprite a GIF</a>
+<a href="/png-sprite-sheet-to-gif/">Sprite PNG</a>
+<a href="/about/">Acerca de</a>
+<a href="/contact/">Contacto</a>
+</nav>
+<select id="lang-select" aria-label="Idioma"><option value="en">EN</option><option value="es" selected>ES</option><option value="pt">PT</option><option value="fr">FR</option><option value="de">DE</option><option value="it">IT</option><option value="nl">NL</option><option value="pl">PL</option><option value="sv">SV</option><option value="no">NO</option><option value="da">DA</option><option value="cs">CS</option><option value="ro">RO</option><option value="uk">UK</option><option value="ru">RU</option><option value="tr">TR</option><option value="ar">AR</option><option value="id">ID</option><option value="ms">MS</option><option value="vi">VI</option><option value="th">TH</option><option value="tl">TL</option><option value="ja">JA</option><option value="ko">KO</option><option value="zh">ZH</option></select>
+<button id="theme-toggle" type="button">Noche</button>
+<button id="nav-toggle" type="button" aria-label="Menú" aria-expanded="false">&#9776;</button>
+</header>
+<nav class="mobile-page-strip"><a href="/sprite-sheet-to-gif/">Hoja de sprites a GIF</a><a href="/png-sprite-sheet-to-gif/">Hoja de sprites PNG a GIF</a><a href="/animated-sprite-maker/">Creador de sprites animados</a><a href="/sprite-sheet-animator/">Animador de hojas de sprites</a><a href="/gif-from-sprite-sheet-online/">GIF desde hoja de sprites en línea</a></nav>
+<main>
+<div class="hero"><div class="wrap"><h1>Creador de GIF desde una hoja de sprites</h1><p>Convierte una sola imagen de hoja de sprites en un GIF animado suave en segundos. Todo funciona en tu navegador, así que tu arte nunca sale de tu dispositivo.</p><span class="trust-pill">100% privado, cero subidas</span></div></div>
+
+<div class="wrap"><div class="tool-card">
+<div class="tool-grid">
+<div>
+<div class="dropzone" id="dropzone">
+<strong>Suelta tu hoja de sprites aquí</strong>
+<span>PNG, JPG, WebP, GIF o BMP. También puedes pegar con Ctrl+V</span>
+<button class="btn" id="open-btn" type="button">Abrir hoja de sprites</button>
+<button class="quiet" id="sample-btn" type="button">Probar ejemplo</button>
+<input type="file" id="file-input" accept="image/*" hidden>
+<input type="file" id="replace-input" accept="image/*" hidden>
+</div>
+<div class="loaded-info" id="loaded-info">
+<img id="sheet-thumb" alt="">
+<div class="file-meta"><strong><span id="file-name"></span><span class="loaded-badge">&#10003; Cargado</span></strong>
+<span id="file-meta"></span></div>
+<div class="loaded-btns">
+<button class="btn secondary small" id="replace-btn" type="button">Reemplazar</button>
+<button class="quiet" id="remove-btn" type="button">Eliminar</button>
+</div>
+</div>
+<div class="beginner-row">
+<label for="cols">Columnas<input type="number" id="cols" min="1" max="64" value="4"></label>
+<label for="rows">Filas<input type="number" id="rows" min="1" max="64" value="2"></label>
+<label for="fps">Velocidad: <span id="fps-value">12 FPS</span><input type="range" id="fps" min="1" max="30" value="12"></label>
+</div>
+<p class="frame-info" id="frame-info"></p>
+<div class="tool-actions">
+<button class="btn" id="make-btn" type="button" disabled>Crear GIF</button>
+<button class="quiet" id="reset-btn" type="button">Restablecer</button>
+</div>
+<details class="easy-details"><summary>Más opciones</summary>
+<div class="option-row">
+<label for="frame-w">Ancho de fotograma px (0 = auto)</label><input type="number" id="frame-w" min="0" max="10000" value="0">
+<label for="frame-h">Alto de fotograma px (0 = auto)</label><input type="number" id="frame-h" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="margin">Margen px</label><input type="number" id="margin" min="0" max="10000" value="0">
+<label for="spacing">Espaciado px</label><input type="number" id="spacing" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="start-frame">Fotograma inicial</label><input type="number" id="start-frame" min="1" max="4096" value="1">
+<label for="end-frame">Fotograma final</label><input type="number" id="end-frame" min="1" max="4096" value="8">
+</div>
+<div class="option-row">
+<label for="loop-count">Repetición</label>
+<select id="loop-count"><option value="forever">Repetir siempre</option><option value="once">Reproducir una vez</option><option value="3">3 veces</option><option value="5">5 veces</option><option value="10">10 veces</option></select>
+<label for="output-scale">Tamaño de salida</label>
+<select id="output-scale"><option value="0.5">Mitad de tamaño</option><option value="1" selected>Tamaño original</option><option value="2">Tamaño 2x</option><option value="3">Tamaño 3x</option></select>
+</div>
+<div class="option-row">
+<label for="bg-mode">Fondo</label>
+<select id="bg-mode"><option value="transparent">Transparente</option><option value="color">Color sólido</option></select>
+<input type="color" id="bg-color" value="#ffffff" aria-label="Color sólido">
+<label for="play-order">Orden de reproducción</label>
+<select id="play-order"><option value="normal">Normal</option><option value="reverse">Inverso</option><option value="pingpong">Ida y vuelta</option></select>
+</div>
+</details>
+<p class="status" id="status" role="status"></p>
+</div>
+<div class="result-panel">
+<h2>Vista previa en vivo y tu GIF</h2>
+<p class="result-empty" id="preview-empty">Tu vista previa animada aparecerá aquí después de cargar una hoja de sprites.</p>
+<div class="preview-box"><canvas id="preview-canvas" width="160" height="120"></canvas></div>
+<img id="result-img" alt="GIF">
+<p class="status" id="result-meta"></p>
+<a class="btn" id="download-btn" href="#" download="sprite.gif" style="display:none">Descargar GIF</a>
+</div>
+</div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="wrap">
+<section><h2>¿Qué es una hoja de sprites?</h2><p>Una hoja de sprites es una sola imagen que contiene muchas imágenes pequeñas, llamadas fotogramas o sprites, ordenadas en una cuadrícula ordenada de columnas y filas. Los desarrolladores de juegos y los animadores usan hojas de sprites porque un solo archivo es más fácil de cargar, compartir y gestionar que decenas de imágenes separadas. Un personaje que camina, una moneda que gira, un efecto de explosión o un icono que parpadea pueden vivir en una sola hoja, con cada celda guardando un paso del movimiento. Para ver la animación, los fotogramas deben mostrarse uno tras otro a una velocidad constante, que es exactamente lo que hace un GIF animado. Esta herramienta corta tu hoja en fotogramas, los reproduce en orden y guarda el resultado como un archivo GIF estándar que funciona en navegadores, aplicaciones de chat, documentos y prototipos de juegos.</p></section>
+<section><h2>Cómo crear un GIF desde una hoja de sprites</h2><ol class="steps"><li>Abre, suelta o pega tu imagen de hoja de sprites en el cuadro de arriba. Los archivos PNG con transparencia funcionan mejor, pero también se aceptan hojas JPG, WebP, GIF y BMP. También puedes pulsar Probar ejemplo para ver la herramienta funcionar con una hoja de una pelota que rebota.</li><li>Define el número de columnas y filas para que cada fotograma quede dentro de su propia celda y luego ajusta la velocidad en fotogramas por segundo. La vista previa en vivo se actualiza al instante, así puedes ver la animación mientras ajustas la cuadrícula. Si los fotogramas se ven desplazados, abre Más opciones y define el margen, el espaciado o el tamaño exacto del fotograma.</li><li>Pulsa Crear GIF y luego descarga el GIF animado terminado. Todo el proceso ocurre dentro de tu navegador, así que no se sube nada, no se necesita ninguna cuenta y el GIF no lleva marca de agua.</li></ol></section>
+<section><h2>Por qué usar este creador de GIF desde hojas de sprites</h2><div class="cards">
+<div class="card"><h3>Privado por diseño</h3><p>Tu hoja de sprites se corta y se codifica localmente en tu navegador. No se sube nada, no se guarda nada en un servidor y no hay seguimiento de tu arte ni de tus recursos de juego.</p></div>
+<div class="card"><h3>Vista previa en vivo mientras editas</h3><p>Las columnas, las filas, la velocidad, el rango de fotogramas y el orden de reproducción actualizan la vista previa animada al instante. Ves exactamente cómo se verá el GIF antes de descargarlo.</p></div>
+<div class="card"><h3>Soporte de fondo transparente</h3><p>Las hojas de sprites PNG conservan su transparencia en el GIF, lo que es perfecto para sprites de juegos, pegatinas y superposiciones. También puedes colocar la animación sobre un fondo de color sólido.</p></div>
+</div></section>
+<section><h2>Elegir columnas, filas y velocidad</h2><p>La cuadrícula debe coincidir con la forma en que se dibujó la hoja. Si un ciclo de caminata de un personaje tiene ocho poses una al lado de la otra, la hoja tiene ocho columnas y una fila. Si las poses pasan a una segunda línea, cuenta tanto las columnas como las filas. Cuando la herramienta carga una hoja con espacios transparentes claros entre fotogramas, adivina la cuadrícula por ti, pero siempre debes confirmarla con la vista previa. La velocidad se mide en fotogramas por segundo, a menudo abreviado como FPS. Los movimientos lentos, como un icono que parpadea, se ven bien a 4 a 8 FPS. Los ciclos de caminar y correr suelen sentirse naturales a 10 a 16 FPS. Los efectos muy rápidos pueden usar 20 FPS o más, aunque el tiempo del GIF funciona en centésimas de segundo, así que las frecuencias de fotogramas extremadamente altas se redondean. Si la animación se ve entrecortada, el orden de los fotogramas o la cuadrícula suelen estar mal, más que la velocidad. Si se ve suave pero apresurada, baja los FPS poco a poco hasta que el movimiento se sienta correcto.</p></section>
+<section><h2>Tamaño de fotograma, margen y espaciado</h2><p>La mayoría de las hojas de sprites se dividen de manera uniforme, así que el ancho del fotograma es simplemente el ancho de la hoja dividido entre el número de columnas. Algunas hojas incluyen un margen alrededor del borde o un espaciado, también llamado relleno o canal, entre fotogramas. Si tu vista previa muestra cortes de fotogramas vecinos o el personaje se desplaza de lado, abre Más opciones e introduce el margen y el espaciado en píxeles. También puedes escribir un ancho y un alto exactos de fotograma cuando la hoja usa celdas de tamaño fijo, como sprites de 32 por 32 o 64 por 64 píxeles, con espacio vacío extra en el borde. El número de fotogramas y el tamaño de salida se muestran debajo de las entradas, así puedes confirmar el corte antes de crear el GIF. Acertar con la cuadrícula importa más que cualquier otro ajuste, porque un desplazamiento de un píxel se repite en cada fotograma y hace que toda la animación se tambalee.</p></section>
+
+<section><h2>Referencia de cuadrícula y velocidad</h2>
+<table><thead><tr><th>Fotogramas</th><th>A 8 FPS</th><th>A 12 FPS</th><th>A 24 FPS</th></tr></thead><tbody>
+<tr><td>4 fotogramas</td><td>0.5 segundos</td><td>0.33 segundos</td><td>0.17 segundos</td></tr>
+<tr><td>8 fotogramas</td><td>1 segundo</td><td>0.67 segundos</td><td>0.33 segundos</td></tr>
+<tr><td>12 fotogramas</td><td>1.5 segundos</td><td>1 segundo</td><td>0.5 segundos</td></tr>
+<tr><td>24 fotogramas</td><td>3 segundos</td><td>2 segundos</td><td>1 segundo</td></tr>
+<tr><td>48 fotogramas</td><td>6 segundos</td><td>4 segundos</td><td>2 segundos</td></tr>
+</tbody></table>
+<table><thead><tr><th>Tamaño de fotograma</th><th>Píxeles por fotograma</th><th>Bueno para</th></tr></thead><tbody>
+<tr><td>32 x 32 px</td><td>1,024</td><td>Sprites e iconos retro en píxeles</td></tr>
+<tr><td>64 x 64 px</td><td>4,096</td><td>Personajes pequeños de juego y pegatinas</td></tr>
+<tr><td>128 x 128 px</td><td>16,384</td><td>Sprites y efectos detallados</td></tr>
+<tr><td>256 x 256 px</td><td>65,536</td><td>Vistas previas grandes y páginas de tienda</td></tr>
+<tr><td>512 x 512 px</td><td>262,144</td><td>Animaciones de muestra, archivos más grandes</td></tr>
+</tbody></table>
+</section>
+
+<section class="faq"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué formatos de imagen puedo usar como hoja de sprites?</summary><p>Se aceptan imágenes PNG, JPG, WebP, GIF y BMP. Se recomienda PNG porque conserva los bordes nítidos y la transparencia. Las hojas JPG funcionan, pero los artefactos de compresión alrededor del sprite pueden verse sucios en el GIF.</p></details>
+<details><summary>¿Mi hoja de sprites se sube a un servidor?</summary><p>No. El corte, la vista previa y la codificación del GIF ocurren dentro de tu navegador. Puedes comprobarlo cargando la página, apagando tu conexión a internet y creando un GIF sin conexión.</p></details>
+<details><summary>¿El GIF puede conservar un fondo transparente?</summary><p>Sí. Si tu hoja tiene transparencia y la opción de fondo está en Transparente, el GIF conserva los píxeles transparentes. La transparencia del GIF es totalmente clara o totalmente sólida, así que las sombras suaves semitransparentes se vuelven sólidas o claras.</p></details>
+<details><summary>¿Cuántos fotogramas puede tener el GIF?</summary><p>No hay un límite fijo de fotogramas. El límite práctico es la memoria de tu dispositivo y el tamaño final del archivo. Las hojas con unos cientos de fotogramas pequeños normalmente están bien, mientras que los fotogramas muy grandes producen archivos GIF grandes.</p></details>
+</section>
+
+<section><h2>Las hojas de sprites en juegos, aplicaciones y la web</h2>
+<p>Las hojas de sprites han formado parte del desarrollo de juegos durante décadas. Las consolas antiguas guardaban las poses de los personajes en memoria de mosaicos, y los motores 2D modernos todavía cargan un atlas de texturas en lugar de cientos de archivos pequeños, porque menos archivos significa una carga más rápida y un dibujo más suave. Los desarrolladores independientes dibujan ciclos de caminata, animaciones de ataque, poses en reposo y efectos como hojas, y luego las cortan en su motor. Los diseñadores usan la misma idea para conjuntos de iconos, paquetes de emojis y animaciones de carga. Una hoja también es la forma más fácil de compartir una animación con otra persona, porque todo el movimiento viaja dentro de un archivo de imagen común que cualquiera puede abrir.</p>
+<p>Convertir esa hoja en un GIF hace que la animación sea visible en todas partes. Un GIF se reproduce solo en un navegador, en aplicaciones de chat, en documentos, en informes de errores y en publicaciones de redes sociales, sin motor, sin código y sin un visor especial. Eso hace que los GIF sean perfectos para mostrar a un compañero cómo se mueve un personaje, publicar una actualización de progreso, documentar un error de animación o previsualizar una pegatina antes de que entre en un paquete. Este creador une los dos mundos: tu hoja de sprites de producción entra y sale un GIF animado que se puede compartir, sin instalar software ni subir tu arte a un desconocido.</p>
+<h3>Diseños comunes de hojas de sprites</h3>
+<ul>
+<li>Tira de una sola fila: todos los fotogramas uno al lado del otro, por ejemplo 8 columnas y 1 fila para un ciclo de caminata.</li>
+<li>Tira de una sola columna: fotogramas apilados verticalmente, común para efectos de caída o subida.</li>
+<li>Hoja en cuadrícula: varias filas, a menudo una fila por dirección, como abajo, izquierda, derecha y arriba.</li>
+<li>Hoja atlas: muchos sprites diferentes empaquetados juntos, donde cada animación usa solo parte de la hoja.</li>
+<li>Hoja con relleno: fotogramas separados por espaciado o rodeados por un margen para evitar que se mezclen entre celdas.</li>
+</ul>
+<p>Para una hoja en cuadrícula con una dirección por fila, usa las opciones de fotograma inicial y final para exportar una fila cada vez. Para un atlas, define el ancho y el alto exactos del fotograma para que el corte coincida con el tamaño de celda usado por el artista. La vista previa en vivo siempre muestra el resultado de tus elecciones, así que experimentar no cuesta nada.</p>
+</section>
+<section><h2>Lograr una animación suave y limpia</h2>
+<p>La suavidad viene de tres cosas: un corte correcto, una frecuencia de fotogramas sensata y un contenido de fotogramas consistente. Un corte correcto significa que cada celda contiene exactamente una pose, centrada de la misma manera. Si el personaje salta a izquierda y derecha en la vista previa, probablemente las columnas están mal o la hoja tiene un espaciado que debe introducirse en Más opciones. Si la parte superior de la cabeza se corta en algunos fotogramas, revisa las filas y el alto del fotograma. Un error de un píxel es fácil de pasar por alto en una imagen fija, pero muy visible en movimiento, así que mira la vista previa durante algunos ciclos antes de descargar.</p>
+<p>La frecuencia de fotogramas controla la sensación del movimiento. La animación tradicional dibujada a mano suele usar 12 dibujos por segundo, y muchos ciclos de caminata en pixel art se ven mejor entre 8 y 14 FPS. Efectos como explosiones y destellos pueden ir más rápido, mientras que las animaciones suaves en reposo, el parpadeo y los iconos flotantes se ven mejor lentos. Los retrasos de fotograma del GIF se guardan en centésimas de segundo, así que 12 FPS se convierte en un retraso de unas 8 centésimas, y la velocidad real de reproducción se acerca a la que elegiste. Los retrasos muy pequeños por debajo de 2 centésimas se redondean hacia arriba en la mayoría de los navegadores, por lo que los ajustes de FPS extremadamente altos dejan de hacer el GIF más rápido.</p>
+<table><thead><tr><th>Velocidad</th><th>Retraso por fotograma</th><th>Bueno para</th></tr></thead><tbody>
+<tr><td>4 FPS</td><td>25 centésimas</td><td>Iconos que parpadean, pulsos lentos, bucles simples de dos fotogramas</td></tr>
+<tr><td>8 FPS</td><td>13 centésimas</td><td>Poses en reposo en pixel art, flotación suave, movimiento de estilo retro</td></tr>
+<tr><td>12 FPS</td><td>8 centésimas</td><td>Ciclos de caminata, animación de personajes, tiempos clásicos de dibujos animados</td></tr>
+<tr><td>16 FPS</td><td>6 centésimas</td><td>Correr, ataques rápidos, efectos suaves</td></tr>
+<tr><td>24 FPS</td><td>4 centésimas</td><td>Efectos muy rápidos y suavidad casi de video</td></tr>
+</tbody></table>
+<p>El contenido consistente también importa. Si un fotograma de la hoja está en blanco, el GIF parpadeará. Si el último fotograma repite el primero, el bucle parecerá pausarse. Usa el rango de fotograma inicial y final para recortar celdas en blanco o duplicadas en los bordes de la hoja. El orden de ida y vuelta reproduce los fotogramas hacia adelante y luego hacia atrás, lo que conviene a movimientos de rebote, balanceo y respiración que no deben saltar de vuelta al inicio. El orden inverso es útil cuando una hoja se dibujó en la dirección opuesta al movimiento que quieres.</p>
+</section>
+<section><h2>Transparencia, colores y tamaño del archivo GIF</h2>
+<p>GIF es un formato antiguo con límites claros. Cada GIF puede mostrar como máximo 256 colores, y la transparencia es un solo color totalmente transparente en lugar de un alfa suave. El pixel art y la ilustración plana suelen caber fácilmente dentro de 256 colores, así que el resultado se ve idéntico a la hoja. El arte fotográfico o muy sombreado tiene muchos más colores, así que el codificador debe elegir una paleta que represente la imagen lo mejor posible, y los degradados suaves pueden mostrar bandas. Esta herramienta construye una paleta compartida a partir de todos los fotogramas, lo que mantiene los colores estables durante la animación en lugar de cambiar entre fotogramas. Si tu sprite usa sombras suaves o efectos de brillo con píxeles semitransparentes, esos píxeles se vuelven sólidos o transparentes en el GIF. Colocar la animación sobre un color de fondo sólido suele verse más limpio para ese tipo de arte.</p>
+<p>El tamaño del archivo crece con el tamaño del fotograma, el número de fotogramas y el detalle de color. Un personaje de 64 por 64 píxeles con 8 fotogramas crea un GIF diminuto, mientras que una animación de 512 por 512 con 60 fotogramas puede llegar a varios megabytes. Para mantener el archivo pequeño, usa el tamaño de salida más pequeño que aún se vea nítido, recorta los fotogramas no usados con las opciones de rango y evita el ruido fotográfico en la hoja. La opción de tamaño de salida puede reducir las dimensiones a la mitad para aplicaciones de chat o duplicarlas y triplicarlas con píxeles nítidos para pixel art que de otro modo se vería demasiado pequeño. El tamaño terminado se muestra junto al botón de descarga, así puedes ajustar y volver a crear el GIF hasta que encaje en tu límite.</p>
+<ul>
+<li>Usa hojas PNG para bordes nítidos y transparencia. La compresión JPG añade ruido que infla el tamaño del GIF.</li>
+<li>Recorta los fotogramas en blanco. Cada fotograma extra añade bytes aunque nada se mueva.</li>
+<li>Prefiere colores planos antes que degradados cuando dibujes sprites pensados para exportar a GIF.</li>
+<li>Escala el pixel art por números enteros como 2x o 3x para mantener los píxeles nítidos y cuadrados.</li>
+<li>Repite siempre para pegatinas e iconos, reproduce una vez para efectos únicos, o define un número de repeticiones para presentaciones.</li>
+</ul>
+</section>
+<section><h2>Usar tu GIF en todas partes</h2>
+<p>Una vez descargado, el GIF se comporta como cualquier otro archivo de imagen con movimiento incorporado. Suéltalo en un chat para mostrar una animación, adjúntalo a un informe de errores para que un desarrollador vea el fallo exacto, insértalo en documentación o en un diario de desarrollo, o publícalo en redes sociales para compartir el progreso. Los desarrolladores de juegos suelen exportar GIF de personajes nuevos para páginas de tienda y publicaciones de la comunidad, porque una vista previa en movimiento explica el juego más rápido que una captura fija. Los profesores y estudiantes usan GIF de sprites para aprender cómo funcionan los tiempos de animación, cambiando los FPS y viendo cómo los mismos fotogramas se sienten perezosos, naturales o frenéticos.</p>
+<p>Como el GIF se crea localmente, el arte de juegos sin publicar, el trabajo para clientes y los dibujos personales se mantienen privados. No hay cola de subida, ni cuenta, ni marca de agua, ni límite en cuántos GIF creas. Si el resultado no es correcto, cambia un ajuste y pulsa Crear GIF otra vez. La hoja en tu dispositivo nunca se modifica, así que tu arte original permanece exactamente como estaba.</p>
+<table><thead><tr><th>Tamaño de hoja</th><th>Cuadrícula de ejemplo</th><th>Tamaño de fotograma</th><th>Uso típico</th></tr></thead><tbody>
+<tr><td>256 x 32 px</td><td>8 columnas, 1 fila</td><td>32 x 32 px</td><td>Ciclo de caminata de personaje pequeño en píxeles</td></tr>
+<tr><td>512 x 512 px</td><td>4 columnas, 4 filas</td><td>128 x 128 px</td><td>Hoja de personaje en cuatro direcciones</td></tr>
+<tr><td>1024 x 256 px</td><td>8 columnas, 2 filas</td><td>128 x 128 px</td><td>Animaciones de ataque y reposo juntas</td></tr>
+<tr><td>768 x 128 px</td><td>6 columnas, 1 fila</td><td>128 x 128 px</td><td>Tira de efecto de explosión o magia</td></tr>
+<tr><td>2048 x 2048 px</td><td>8 columnas, 8 filas</td><td>256 x 256 px</td><td>Atlas grande y detallado de sprites</td></tr>
+</tbody></table>
+</section>
+<section><h2>Solución de problemas al cortar hojas de sprites</h2>
+<table><thead><tr><th>Problema</th><th>Causa probable</th><th>Solución</th></tr></thead><tbody>
+<tr><td>Los fotogramas muestran partes de dos poses</td><td>Número de columnas incorrecto o espaciado no introducido</td><td>Vuelve a contar las columnas y luego define el espaciado en Más opciones</td></tr>
+<tr><td>El personaje se desplaza de lado</td><td>Margen alrededor del borde de la hoja</td><td>Introduce el margen en píxeles</td></tr>
+<tr><td>La animación parpadea vacía</td><td>Celdas en blanco incluidas en el rango</td><td>Define el fotograma inicial y final para saltar los espacios en blanco</td></tr>
+<tr><td>El bucle parece pausarse</td><td>Primer fotograma repetido al final</td><td>Reduce el fotograma final en uno</td></tr>
+<tr><td>Los colores se ven con bandas</td><td>Más de 256 colores en el arte</td><td>Usa colores más planos o un tamaño de salida menor</td></tr>
+<tr><td>La sombra suave se ve dura</td><td>El GIF no tiene semitransparencia</td><td>Elige un color de fondo sólido</td></tr>
+<tr><td>El archivo GIF es muy grande</td><td>Fotogramas grandes o muchos fotogramas</td><td>Reduce el tamaño de salida a la mitad y recorta fotogramas</td></tr>
+</tbody></table>
+<p>Si la vista previa sigue viéndose mal, abre la hoja en cualquier visor de imágenes y amplía. Cuenta las poses, busca bordes vacíos y revisa si los fotogramas se tocan entre sí o tienen huecos. La mayoría de los problemas de corte se vuelven obvios con mucho zoom, y la solución suele ser un solo número en los campos de cuadrícula, margen o espaciado.</p>
+</section>
+<section class="faq"><h2>Más preguntas sobre GIF de hojas de sprites</h2>
+<details><summary>¿Cuál es la diferencia entre una hoja de sprites y un GIF?</summary><p>Una hoja de sprites es una imagen fija que contiene cada fotograma en una cuadrícula. No se mueve por sí sola, pero los motores de juego la cortan durante el juego. Un GIF es un archivo de animación que guarda los fotogramas en secuencia con tiempos, así que se reproduce automáticamente en navegadores y aplicaciones de chat. Esta herramienta convierte la hoja en el GIF cortando la cuadrícula y codificando los fotogramas en orden.</p></details>
+<details><summary>¿Por qué mi GIF se ve borroso o pixelado?</summary><p>Se supone que el pixel art se ve pixelado, y escalar por 2x o 3x mantiene esos píxeles nítidos. Lo borroso suele venir de una hoja JPG, de escalar por una fracción o de una hoja que ya era pequeña. Empieza desde el PNG original a tamaño completo, usa escala de números enteros y el GIF coincidirá con el arte de origen.</p></details>
+<details><summary>¿Puedo exportar solo parte de una hoja grande?</summary><p>Sí. Define las columnas y filas para toda la cuadrícula y luego usa las opciones de fotograma inicial y final para elegir el rango que quieres. Esta es la forma normal de exportar una fila de dirección de una hoja de personaje en cuatro direcciones, o un efecto de un atlas.</p></details>
+<details><summary>¿La herramienta funciona en teléfonos y tabletas?</summary><p>Sí. El creador funciona en navegadores móviles modernos, y el diseño se adapta a pantallas pequeñas con la vista previa y el botón de descarga cerca de las entradas. Las hojas grandes están limitadas por la memoria del dispositivo, así que en un teléfono antiguo puede ayudar usar una hoja más pequeña o menos fotogramas.</p></details>
+</section>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><strong>GIF Maker from Sprite Sheet</strong><br>Por <a href="https://akshaypimple459.github.io/" rel="author nofollow noopener">Akshay Pimple</a></div>
+<nav><a href="/about/">Acerca de</a><a href="/contact/">Contacto</a><a href="/privacy-policy/">Política de privacidad</a><a href="/disclaimer/">Aviso legal</a><a href="/terms/">Términos</a></nav>
+</div></div></footer>
+<nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Inicio</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/png-sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animar</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Info</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Correo</span></a></nav>
+<script>window.TOOL_TEXT={"loaded": "Cargado", "day": "Día", "night": "Noche", "framesWord": "fotogramas", "loadedStatus": "Hoja de sprites cargada. Revisa la vista previa y luego pulsa Crear GIF.", "loading": "Cargando la hoja de sprites en tu navegador...", "done": "Listo. Tu GIF está listo para descargar.", "doneShort": "GIF listo", "onlyImage": "Elige un archivo de imagen (PNG, JPG, WebP, GIF o BMP).", "decodeError": "No se pudo leer esta imagen. Puede estar dañada o no ser un archivo de imagen real.", "making": "Creando tu GIF en tu navegador...", "makeError": "No se pudo crear el GIF. Prueba con menos fotogramas o un tamaño de salida menor."};</script>
+<script src="/assets/app.js?v=e2c50014" defer></script>
+</body>
+</html>

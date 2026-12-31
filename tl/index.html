@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tl" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gumawa ng GIF mula sa Sprite Sheet Libre</title>
+<meta name="description" content="Gawing animated GIF ang sprite sheet nang libre sa browser. Itakda ang columns, rows at bilis, live preview, walang upload.">
+<link rel="canonical" href="https://gifmakerfromspritesheet.github.io/tl/">
+<link rel="alternate" hreflang="en" href="https://gifmakerfromspritesheet.github.io/">
+<link rel="alternate" hreflang="es" href="https://gifmakerfromspritesheet.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://gifmakerfromspritesheet.github.io/pt/">
+<link rel="alternate" hreflang="fr" href="https://gifmakerfromspritesheet.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://gifmakerfromspritesheet.github.io/de/">
+<link rel="alternate" hreflang="it" href="https://gifmakerfromspritesheet.github.io/it/">
+<link rel="alternate" hreflang="nl" href="https://gifmakerfromspritesheet.github.io/nl/">
+<link rel="alternate" hreflang="pl" href="https://gifmakerfromspritesheet.github.io/pl/">
+<link rel="alternate" hreflang="sv" href="https://gifmakerfromspritesheet.github.io/sv/">
+<link rel="alternate" hreflang="no" href="https://gifmakerfromspritesheet.github.io/no/">
+<link rel="alternate" hreflang="da" href="https://gifmakerfromspritesheet.github.io/da/">
+<link rel="alternate" hreflang="cs" href="https://gifmakerfromspritesheet.github.io/cs/">
+<link rel="alternate" hreflang="ro" href="https://gifmakerfromspritesheet.github.io/ro/">
+<link rel="alternate" hreflang="uk" href="https://gifmakerfromspritesheet.github.io/uk/">
+<link rel="alternate" hreflang="ru" href="https://gifmakerfromspritesheet.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://gifmakerfromspritesheet.github.io/tr/">
+<link rel="alternate" hreflang="ar" href="https://gifmakerfromspritesheet.github.io/ar/">
+<link rel="alternate" hreflang="id" href="https://gifmakerfromspritesheet.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://gifmakerfromspritesheet.github.io/ms/">
+<link rel="alternate" hreflang="vi" href="https://gifmakerfromspritesheet.github.io/vi/">
+<link rel="alternate" hreflang="th" href="https://gifmakerfromspritesheet.github.io/th/">
+<link rel="alternate" hreflang="tl" href="https://gifmakerfromspritesheet.github.io/tl/">
+<link rel="alternate" hreflang="ja" href="https://gifmakerfromspritesheet.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://gifmakerfromspritesheet.github.io/ko/">
+<link rel="alternate" hreflang="zh" href="https://gifmakerfromspritesheet.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://gifmakerfromspritesheet.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gumawa ng GIF mula sa Sprite Sheet Libre">
+<meta property="og:description" content="Gawing animated GIF ang sprite sheet nang libre sa browser. Itakda ang columns, rows at bilis, live preview, walang upload.">
+<meta property="og:url" content="https://gifmakerfromspritesheet.github.io/tl/">
+<meta property="og:image" content="https://gifmakerfromspritesheet.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
+
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="/tl/"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="3" width="9" height="9" rx="2" fill="#6d28d9"/><rect x="13" y="3" width="9" height="9" rx="2" fill="#c2185b"/><rect x="2" y="14" width="9" height="9" rx="2" fill="#f59e0b"/><path d="M16 15.5l6 3.5-6 3.5z" fill="#0d9488"/></svg><span>GIF Maker from Sprite Sheet</span></a>
+<nav class="main-nav" id="main-nav">
+<a href="/sprite-sheet-to-gif/">Sprite sa GIF</a>
+<a href="/png-sprite-sheet-to-gif/">PNG Sprite</a>
+<a href="/about/">Tungkol</a>
+<a href="/contact/">Makipag-ugnayan</a>
+</nav>
+<select id="lang-select" aria-label="Wika"><option value="en">EN</option><option value="es">ES</option><option value="pt">PT</option><option value="fr">FR</option><option value="de">DE</option><option value="it">IT</option><option value="nl">NL</option><option value="pl">PL</option><option value="sv">SV</option><option value="no">NO</option><option value="da">DA</option><option value="cs">CS</option><option value="ro">RO</option><option value="uk">UK</option><option value="ru">RU</option><option value="tr">TR</option><option value="ar">AR</option><option value="id">ID</option><option value="ms">MS</option><option value="vi">VI</option><option value="th">TH</option><option value="tl" selected>TL</option><option value="ja">JA</option><option value="ko">KO</option><option value="zh">ZH</option></select>
+<button id="theme-toggle" type="button">Gabi</button>
+<button id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+</header>
+<nav class="mobile-page-strip"><a href="/sprite-sheet-to-gif/">Sprite Sheet sa GIF</a><a href="/png-sprite-sheet-to-gif/">PNG Sprite Sheet sa GIF</a><a href="/animated-sprite-maker/">Animated Sprite Maker</a><a href="/sprite-sheet-animator/">Sprite Sheet Animator</a><a href="/gif-from-sprite-sheet-online/">GIF mula sa Sprite Sheet Online</a></nav>
+<main>
+<div class="hero"><div class="wrap"><h1>Gumawa ng GIF mula sa Sprite Sheet</h1><p>Gawing makinis na animated GIF ang isang sprite sheet image sa ilang segundo. Lahat ay tumatakbo sa iyong browser, kaya hindi kailanman umaalis sa iyong device ang iyong artwork.</p><span class="trust-pill">100% Pribado, Walang Upload</span></div></div>
+
+<div class="wrap"><div class="tool-card">
+<div class="tool-grid">
+<div>
+<div class="dropzone" id="dropzone">
+<strong>Ihulog dito ang iyong sprite sheet</strong>
+<span>PNG, JPG, WebP, GIF o BMP. Maaari ka ring mag-paste gamit ang Ctrl+V</span>
+<button class="btn" id="open-btn" type="button">Buksan ang Sprite Sheet</button>
+<button class="quiet" id="sample-btn" type="button">Subukan ang Sample</button>
+<input type="file" id="file-input" accept="image/*" hidden>
+<input type="file" id="replace-input" accept="image/*" hidden>
+</div>
+<div class="loaded-info" id="loaded-info">
+<img id="sheet-thumb" alt="">
+<div class="file-meta"><strong><span id="file-name"></span><span class="loaded-badge">&#10003; Na-load</span></strong>
+<span id="file-meta"></span></div>
+<div class="loaded-btns">
+<button class="btn secondary small" id="replace-btn" type="button">Palitan</button>
+<button class="quiet" id="remove-btn" type="button">Alisin</button>
+</div>
+</div>
+<div class="beginner-row">
+<label for="cols">Mga Column<input type="number" id="cols" min="1" max="64" value="4"></label>
+<label for="rows">Mga Row<input type="number" id="rows" min="1" max="64" value="2"></label>
+<label for="fps">Bilis: <span id="fps-value">12 FPS</span><input type="range" id="fps" min="1" max="30" value="12"></label>
+</div>
+<p class="frame-info" id="frame-info"></p>
+<div class="tool-actions">
+<button class="btn" id="make-btn" type="button" disabled>Gumawa ng GIF</button>
+<button class="quiet" id="reset-btn" type="button">I-reset</button>
+</div>
+<details class="easy-details"><summary>Mas Maraming Opsyon</summary>
+<div class="option-row">
+<label for="frame-w">Lapad ng frame px (0 = auto)</label><input type="number" id="frame-w" min="0" max="10000" value="0">
+<label for="frame-h">Taas ng frame px (0 = auto)</label><input type="number" id="frame-h" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="margin">Margin px</label><input type="number" id="margin" min="0" max="10000" value="0">
+<label for="spacing">Spacing px</label><input type="number" id="spacing" min="0" max="10000" value="0">
+</div>
+<div class="option-row">
+<label for="start-frame">Simulang frame</label><input type="number" id="start-frame" min="1" max="4096" value="1">
+<label for="end-frame">Panghuling frame</label><input type="number" id="end-frame" min="1" max="4096" value="8">
+</div>
+<div class="option-row">
+<label for="loop-count">Loop</label>
+<select id="loop-count"><option value="forever">Mag-loop magpakailanman</option><option value="once">I-play nang isang beses</option><option value="3">3 beses</option><option value="5">5 beses</option><option value="10">10 beses</option></select>
+<label for="output-scale">Laki ng output</label>
+<select id="output-scale"><option value="0.5">Kalahating laki</option><option value="1" selected>Orihinal na laki</option><option value="2">Laking 2x</option><option value="3">Laking 3x</option></select>
+</div>
+<div class="option-row">
+<label for="bg-mode">Background</label>
+<select id="bg-mode"><option value="transparent">Transparent</option><option value="color">Solid na kulay</option></select>
+<input type="color" id="bg-color" value="#ffffff" aria-label="Solid na kulay">
+<label for="play-order">Ayos ng pag-play</label>
+<select id="play-order"><option value="normal">Normal</option><option value="reverse">Pabaliktad</option><option value="pingpong">Ping-pong</option></select>
+</div>
+</details>
+<p class="status" id="status" role="status"></p>
+</div>
+<div class="result-panel">
+<h2>Live preview at ang iyong GIF</h2>
+<p class="result-empty" id="preview-empty">Lalabas dito ang iyong animated preview pagkatapos mong mag-load ng sprite sheet.</p>
+<div class="preview-box"><canvas id="preview-canvas" width="160" height="120"></canvas></div>
+<img id="result-img" alt="GIF">
+<p class="status" id="result-meta"></p>
+<a class="btn" id="download-btn" href="#" download="sprite.gif" style="display:none">I-download ang GIF</a>
+</div>
+</div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="wrap">
+<section><h2>Ano ang sprite sheet?</h2><p>Ang sprite sheet ay isang image na naglalaman ng maraming maliliit na larawan, na tinatawag na mga frame o sprite, na nakaayos sa maayos na grid ng mga column at row. Ginagamit ng mga game developer at animator ang mga sprite sheet dahil mas madaling i-load, ibahagi at pamahalaan ang isang file kaysa dose-dosenang hiwalay na image. Ang naglalakad na karakter, umiikot na barya, epekto ng pagsabog o kumikislap na icon ay maaaring manirahan sa isang sheet, na ang bawat cell ay may isang hakbang ng galaw. Para makita ang animation, kailangang ipakita ang mga frame nang sunod-sunod sa matatag na bilis, na siyang ginagawa ng animated GIF. Hinahati ng tool na ito ang iyong sheet sa mga frame, pini-play ang mga ito nang sunod-sunod, at sine-save ang resulta bilang karaniwang GIF file na gumagana sa mga browser, chat app, dokumento at game prototype.</p></section>
+<section><h2>Paano gumawa ng GIF mula sa sprite sheet</h2><ol class="steps"><li>Buksan, ihulog o i-paste ang iyong sprite sheet image sa kahon sa itaas. Pinakamahusay ang mga PNG file na may transparency, ngunit tinatanggap din ang mga sheet na JPG, WebP, GIF at BMP. Maaari mo ring pindutin ang Subukan ang Sample para makita ang tool na gumagana sa sheet ng tumatalbog na bola.</li><li>Itakda ang bilang ng mga column at row para ang bawat frame ay nasa sarili nitong cell, pagkatapos ay ayusin ang bilis sa frames per second. Agad na nag-a-update ang live preview, kaya makikita mo ang animation habang inaayos mo ang grid. Kung mukhang nalihis ang mga frame, buksan ang Mas Maraming Opsyon at itakda ang margin, spacing o eksaktong laki ng frame.</li><li>Pindutin ang Gumawa ng GIF, pagkatapos ay i-download ang tapos na animated GIF. Ang buong proseso ay nangyayari sa loob ng iyong browser, kaya walang ina-upload, walang kailangang account, at walang watermark ang GIF.</li></ol></section>
+<section><h2>Bakit gamitin ang sprite sheet GIF maker na ito</h2><div class="cards">
+<div class="card"><h3>Pribado ayon sa disenyo</h3><p>Ang iyong sprite sheet ay hinahati at ine-encode nang lokal sa iyong browser. Walang ina-upload, walang naka-imbak sa server, at walang pagsubaybay sa iyong artwork o game assets.</p></div>
+<div class="card"><h3>Live preview habang nag-e-edit ka</h3><p>Ang mga column, row, bilis, saklaw ng frame at ayos ng pag-play ay agad na nag-a-update sa animated preview. Makikita mo nang eksakto kung ano ang magiging hitsura ng GIF bago mo ito i-download.</p></div>
+<div class="card"><h3>Suporta sa transparent na background</h3><p>Pinapanatili ng mga PNG sprite sheet ang kanilang transparency sa GIF, na perpekto para sa game sprites, sticker at overlay. Maaari mo ring ilagay ang animation sa solid na kulay na background sa halip.</p></div>
+</div></section>
+<section><h2>Pagpili ng mga column, row at bilis</h2><p>Dapat tumugma ang grid sa kung paano iginuhit ang sheet. Kung ang walk cycle ng karakter ay may walong pose na magkakatabi, may walong column at isang row ang sheet. Kung lumilipat ang mga pose sa pangalawang linya, bilangin ang parehong column at row. Kapag nag-load ang tool ng sheet na may malinaw na transparent na puwang sa pagitan ng mga frame, hinuhulaan nito ang grid para sa iyo, ngunit dapat mo itong kumpirmahin palagi gamit ang preview. Ang bilis ay sinusukat sa frames per second, na madalas paikliin bilang FPS. Ang mabagal na galaw tulad ng kumikislap na icon ay maganda sa 4 hanggang 8 FPS. Ang walk at run cycle ay karaniwang natural sa 10 hanggang 16 FPS. Ang napakabilis na epekto ay maaaring gumamit ng 20 FPS o higit pa, bagaman gumagana ang timing ng GIF sa hundredths ng segundo, kaya binibilog ang napakataas na frame rate. Kung mukhang maalog ang animation, karaniwang mali ang ayos ng frame o grid kaysa bilis. Kung makinis ngunit nagmamadali, ibaba nang paunti-unti ang FPS hanggang maging tama ang pakiramdam ng galaw.</p></section>
+<section><h2>Laki ng frame, margin at spacing</h2><p>Karamihan sa mga sprite sheet ay pantay na nahahati, kaya ang lapad ng frame ay lapad lamang ng sheet na hinati sa bilang ng mga column. Ang ilang sheet ay may margin sa paligid ng gilid o spacing, na tinatawag ding padding o gutter, sa pagitan ng mga frame. Kung ipinapakita ng iyong preview ang hiwa ng katabing frame o lumilipat patagilid ang karakter, buksan ang Mas Maraming Opsyon at ilagay ang margin at spacing sa pixel. Maaari mo ring i-type ang eksaktong lapad at taas ng frame kapag gumagamit ang sheet ng fixed size na cell, tulad ng 32 by 32 o 64 by 64 pixel na sprite, na may dagdag na bakanteng espasyo sa gilid. Ipinapakita ang bilang ng frame at laki ng output sa ilalim ng mga input, kaya makukumpirma mo ang hiwa bago gawin ang GIF. Mas mahalaga ang tamang grid kaysa anumang ibang setting, dahil ang isang pixel na paglihis ay nauulit sa bawat frame at ginagawang umuuga ang buong animation.</p></section>
+
+<section><h2>Reference ng grid at bilis</h2>
+<table><thead><tr><th>Mga frame</th><th>Sa 8 FPS</th><th>Sa 12 FPS</th><th>Sa 24 FPS</th></tr></thead><tbody>
+<tr><td>4 frame</td><td>0.5 segundo</td><td>0.33 segundo</td><td>0.17 segundo</td></tr>
+<tr><td>8 frame</td><td>1 segundo</td><td>0.67 segundo</td><td>0.33 segundo</td></tr>
+<tr><td>12 frame</td><td>1.5 segundo</td><td>1 segundo</td><td>0.5 segundo</td></tr>
+<tr><td>24 frame</td><td>3 segundo</td><td>2 segundo</td><td>1 segundo</td></tr>
+<tr><td>48 frame</td><td>6 segundo</td><td>4 segundo</td><td>2 segundo</td></tr>
+</tbody></table>
+<table><thead><tr><th>Laki ng frame</th><th>Pixel bawat frame</th><th>Maganda para sa</th></tr></thead><tbody>
+<tr><td>32 x 32 px</td><td>1,024</td><td>Retro pixel sprite at icon</td></tr>
+<tr><td>64 x 64 px</td><td>4,096</td><td>Maliliit na game character at sticker</td></tr>
+<tr><td>128 x 128 px</td><td>16,384</td><td>Detalyadong sprite at epekto</td></tr>
+<tr><td>256 x 256 px</td><td>65,536</td><td>Malalaking preview at store page</td></tr>
+<tr><td>512 x 512 px</td><td>262,144</td><td>Showcase animation, mas malalaking file</td></tr>
+</tbody></table>
+</section>
+
+<section class="faq"><h2>Mga madalas itanong</h2>
+<details><summary>Aling mga format ng image ang maaari kong gamitin bilang sprite sheet?</summary><p>Tinatanggap ang mga image na PNG, JPG, WebP, GIF at BMP. Inirerekomenda ang PNG dahil pinapanatili nito ang matatalas na gilid at transparency. Gumagana ang mga JPG sheet, ngunit ang compression artifact sa paligid ng sprite ay maaaring magmukhang magulo sa GIF.</p></details>
+<details><summary>Ina-upload ba ang aking sprite sheet sa server?</summary><p>Hindi. Ang paghahati, preview at pag-encode ng GIF ay lahat nangyayari sa loob ng iyong browser. Masusubukan mo ito sa pamamagitan ng pag-load ng page, pagpatay ng iyong internet connection, at paggawa ng GIF habang offline.</p></details>
+<details><summary>Maaari bang panatilihin ng GIF ang transparent na background?</summary><p>Oo. Kung may transparency ang iyong sheet at nakatakda ang opsyon sa background sa Transparent, pinapanatili ng GIF ang transparent na pixel. Ang transparency ng GIF ay ganap na malinaw o ganap na solid, kaya ang malambot na semi transparent na anino ay nagiging solid o malinaw.</p></details>
+<details><summary>Ilang frame ang maaaring magkaroon ang GIF?</summary><p>Walang nakapirming limitasyon sa frame. Ang praktikal na limitasyon ay memorya ng iyong device at laki ng huling file. Karaniwang ayos ang mga sheet na may ilang daang maliliit na frame, habang ang napakalaking frame ay gumagawa ng malalaking GIF file.</p></details>
+</section>
+
+<section><h2>Mga sprite sheet sa mga laro, app at web</h2>
+<p>Matagal nang bahagi ng game development ang mga sprite sheet sa loob ng mga dekada. Nag-imbak ang mga naunang console ng mga pose ng karakter sa tile memory, at ang modernong 2D engine ay naglo-load pa rin ng isang texture atlas sa halip na daan-daang maliliit na file, dahil ang mas kaunting file ay nangangahulugang mas mabilis na pag-load at mas makinis na pagguhit. Gumuguhit ang mga indie developer ng walk cycle, attack animation, idle pose at epekto bilang mga sheet, pagkatapos ay hinahati ang mga ito sa kanilang engine. Ginagamit ng mga designer ang parehong ideya para sa icon set, emoji pack at loading spinner. Ang sheet din ang pinakamadaling paraan para ibahagi ang animation sa ibang tao, dahil ang buong galaw ay naglalakbay sa loob ng isang karaniwang image file na maaaring buksan ng sinuman.</p>
+<p>Ang paggawa sa sheet na iyon na GIF ay ginagawang nakikita ang animation kahit saan. Ang GIF ay kusang nagpi-play sa browser, sa chat app, sa dokumento, sa bug report at sa social media post, nang walang engine, walang code at walang espesyal na viewer. Ginagawa nitong perpekto ang mga GIF para ipakita sa kasamahan kung paano gumagalaw ang karakter, mag-post ng update sa progreso, idokumento ang animation bug, o i-preview ang sticker bago ito pumasok sa pack. Pinag-uugnay ng maker na ito ang dalawang mundo: pumapasok ang iyong production sprite sheet, at lumalabas ang maibabahaging animated GIF, nang hindi nag-i-install ng software o nag-a-upload ng iyong artwork sa estranghero.</p>
+<h3>Mga karaniwang layout ng sprite sheet</h3>
+<ul>
+<li>Strip na isang row: lahat ng frame ay magkakatabi, halimbawa 8 column at 1 row para sa walk cycle.</li>
+<li>Strip na isang column: nakasalansan nang patayo ang mga frame, karaniwan para sa epekto ng pagbagsak o pag-angat.</li>
+<li>Grid sheet: ilang row, kadalasan isang row bawat direksyon, tulad ng pababa, pakaliwa, pakanan at pataas.</li>
+<li>Atlas sheet: maraming magkakaibang sprite na magkakasama, kung saan bahagi lamang ng sheet ang ginagamit ng bawat animation.</li>
+<li>Padded sheet: pinaghihiwalay ng spacing ang mga frame o napapaligiran ng margin para maiwasan ang pagdurugo sa pagitan ng mga cell.</li>
+</ul>
+<p>Para sa grid sheet na may isang direksyon bawat row, gamitin ang mga opsyon sa simulang frame at panghuling frame para i-export ang isang row sa bawat pagkakataon. Para sa atlas, itakda ang eksaktong lapad at taas ng frame para tumugma ang hiwa sa laki ng cell na ginamit ng artist. Palaging ipinapakita ng live preview ang resulta ng iyong mga pinili, kaya walang gastos ang pag-eksperimento.</p>
+</section>
+<section><h2>Pagkuha ng makinis at malinis na animation</h2>
+<p>Nagmumula ang kinis sa tatlong bagay: tamang paghahati, makatwirang frame rate, at pare-parehong nilalaman ng frame. Ang tamang paghahati ay nangangahulugang ang bawat cell ay naglalaman ng eksaktong isang pose, na nakagitna sa parehong paraan. Kung tumatalon pakaliwa at pakanan ang karakter sa preview, malamang na mali ang mga column o may spacing ang sheet na kailangang ilagay sa Mas Maraming Opsyon. Kung napuputol ang tuktok ng ulo sa ilang frame, tingnan ang mga row at taas ng frame. Madaling makaligtaan ang isang pixel na error sa still image ngunit napakalinaw sa galaw, kaya panoorin ang preview nang ilang loop bago mag-download.</p>
+<p>Kinokontrol ng frame rate ang pakiramdam ng galaw. Ang tradisyonal na hand drawn animation ay kadalasang gumagamit ng 12 drawing bawat segundo, at maraming pixel art walk cycle ang pinakamaganda sa pagitan ng 8 at 14 FPS. Maaaring mas mabilis ang mga epekto tulad ng pagsabog at kislap, habang ang banayad na idle animation, pagkislap at lumulutang na icon ay mas maganda kapag mabagal. Ang delay ng frame ng GIF ay naka-imbak sa hundredths ng segundo, kaya ang 12 FPS ay nagiging delay na mga 8 hundredths, at malapit ang totoong bilis ng pag-play sa pinili mo. Ang napakaliit na delay na mas mababa sa 2 hundredths ay binibilog pataas ng karamihan sa browser, kaya humihinto ang napakataas na FPS setting sa pagpapabilis ng GIF.</p>
+<table><thead><tr><th>Bilis</th><th>Delay bawat frame</th><th>Maganda para sa</th></tr></thead><tbody>
+<tr><td>4 FPS</td><td>25 hundredths</td><td>Kumikislap na icon, mabagal na pagtibok, simpleng loop na dalawang frame</td></tr>
+<tr><td>8 FPS</td><td>13 hundredths</td><td>Idle pose ng pixel art, banayad na paglutang, galaw na retro style</td></tr>
+<tr><td>12 FPS</td><td>8 hundredths</td><td>Walk cycle, animation ng karakter, klasikong timing ng cartoon</td></tr>
+<tr><td>16 FPS</td><td>6 hundredths</td><td>Pagtakbo, mabilis na atake, makinis na epekto</td></tr>
+<tr><td>24 FPS</td><td>4 hundredths</td><td>Napakabilis na epekto at kinis na halos video</td></tr>
+</tbody></table>
+<p>Mahalaga rin ang pare-parehong nilalaman. Kung walang laman ang isang frame sa sheet, kikislap ang GIF. Kung inuulit ng huling frame ang unang frame, magmumukhang humihinto ang loop. Gamitin ang saklaw ng simula at panghuling frame para putulin ang walang laman o dobleng cell sa gilid ng sheet. Pini-play ng ping-pong order ang mga frame pasulong at pagkatapos ay paatras, na bagay sa pagtalbog, pag-ugoy at paghinga na hindi dapat tumalon pabalik sa simula. Maginhawa ang pabaliktad na ayos kapag iginuhit ang sheet sa kabaligtaran ng galaw na gusto mo.</p>
+</section>
+<section><h2>Transparency, mga kulay at laki ng GIF file</h2>
+<p>Ang GIF ay lumang format na may malinaw na limitasyon. Ang bawat GIF ay maaaring magpakita ng hanggang 256 kulay, at ang transparency ay isang ganap na transparent na kulay sa halip na makinis na alpha. Karaniwang madaling kasya ang pixel art at flat illustration sa loob ng 256 kulay, kaya magkamukha ang resulta at sheet. Ang photographic o mabigat na naka-shade na artwork ay may mas maraming kulay, kaya kailangang pumili ang encoder ng palette na kumakatawan sa image sa pinakamahusay na paraan, at maaaring magpakita ng banding ang makinis na gradient. Bumubuo ang tool na ito ng isang shared palette mula sa lahat ng frame, na pinapanatiling matatag ang mga kulay sa buong animation sa halip na magbago sa pagitan ng mga frame. Kung gumagamit ang iyong sprite ng malambot na anino o glow effect na may semi transparent na pixel, ang mga pixel na iyon ay nagiging solid o transparent sa GIF. Ang paglalagay ng animation sa solid na kulay ng background ay kadalasang mas malinis para sa ganoong artwork.</p>
+<p>Lumalaki ang laki ng file kasama ng laki ng frame, bilang ng frame at detalye ng kulay. Ang karakter na 64 by 64 pixel na may 8 frame ay gumagawa ng napakaliit na GIF, habang ang animation na 512 by 512 na may 60 frame ay maaaring umabot ng ilang megabyte. Para manatiling maliit ang file, gamitin ang pinakamaliit na laki ng output na matalas pa rin, putulin ang hindi nagamit na frame gamit ang mga opsyon sa saklaw, at iwasan ang photographic noise sa sheet. Maaaring kalahatiin ng opsyon sa laki ng output ang mga dimensyon para sa chat app o doblehin at triplehin ang mga ito na may matatalas na pixel para sa pixel art na kung hindi ay magmumukhang napakaliit. Ipinapakita ang tapos na laki sa tabi ng download button, kaya maaari mong ayusin at gawing muli ang GIF hanggang magkasya ito sa iyong limitasyon.</p>
+<ul>
+<li>Gumamit ng PNG sheet para sa matatalas na gilid at transparency. Nagdaragdag ang JPG compression ng noise na nagpapalaki sa GIF.</li>
+<li>Putulin ang walang lamang frame. Ang bawat dagdag na frame ay nagdaragdag ng byte kahit walang gumagalaw.</li>
+<li>Mas piliin ang flat na kulay kaysa gradient kapag gumuguhit ka ng sprite para sa GIF export.</li>
+<li>I-scale ang pixel art sa buong numero tulad ng 2x o 3x para manatiling matalas at parisukat ang mga pixel.</li>
+<li>Mag-loop magpakailanman para sa sticker at icon, i-play nang isang beses para sa one shot effect, o magtakda ng bilang ng ulit para sa presentation.</li>
+</ul>
+</section>
+<section><h2>Paggamit ng iyong GIF kahit saan</h2>
+<p>Kapag na-download na, ang GIF ay kumikilos tulad ng anumang image file na may built in na galaw. Ihulog ito sa chat para ipakita ang animation, ilakip sa bug report para makita ng developer ang eksaktong glitch, i-embed sa dokumentasyon o devlog, o i-post sa social media para ibahagi ang progreso. Kadalasang nag-e-export ang mga game developer ng GIF ng mga bagong karakter para sa store page at community post, dahil ipinapaliwanag ng gumagalaw na preview ang laro nang mas mabilis kaysa still screenshot. Ginagamit ng mga guro at mag-aaral ang sprite GIF para matutunan kung paano gumagana ang timing ng animation, binabago ang FPS at pinapanood ang parehong frame na tamad, natural o magulo ang pakiramdam.</p>
+<p>Dahil lokal na ginagawa ang GIF, nananatiling pribado ang hindi pa nailalabas na game art, trabaho ng kliyente at personal na guhit. Walang upload queue, walang account, walang watermark at walang limitasyon sa dami ng GIF na ginagawa mo. Kung hindi tama ang resulta, baguhin ang setting at pindutin muli ang Gumawa ng GIF. Hindi kailanman binabago ang sheet sa iyong device, kaya nananatili ang iyong orihinal na artwork nang eksakto tulad ng dati.</p>
+<table><thead><tr><th>Laki ng sheet</th><th>Halimbawang grid</th><th>Laki ng frame</th><th>Karaniwang gamit</th></tr></thead><tbody>
+<tr><td>256 x 32 px</td><td>8 column, 1 row</td><td>32 x 32 px</td><td>Walk cycle ng maliit na pixel character</td></tr>
+<tr><td>512 x 512 px</td><td>4 column, 4 row</td><td>128 x 128 px</td><td>Sheet ng karakter na apat na direksyon</td></tr>
+<tr><td>1024 x 256 px</td><td>8 column, 2 row</td><td>128 x 128 px</td><td>Magkasamang attack at idle animation</td></tr>
+<tr><td>768 x 128 px</td><td>6 column, 1 row</td><td>128 x 128 px</td><td>Strip ng epekto ng pagsabog o mahika</td></tr>
+<tr><td>2048 x 2048 px</td><td>8 column, 8 row</td><td>256 x 256 px</td><td>Malaking detalyadong sprite atlas</td></tr>
+</tbody></table>
+</section>
+<section><h2>Pag-troubleshoot sa paghahati ng sprite sheet</h2>
+<table><thead><tr><th>Problema</th><th>Malamang na sanhi</th><th>Ayos</th></tr></thead><tbody>
+<tr><td>Ipinapakita ng mga frame ang bahagi ng dalawang pose</td><td>Maling bilang ng column o hindi nailagay ang spacing</td><td>Bilangin muli ang mga column, pagkatapos ay itakda ang spacing sa Mas Maraming Opsyon</td></tr>
+<tr><td>Lumilipat patagilid ang karakter</td><td>Margin sa paligid ng gilid ng sheet</td><td>Ilagay ang margin sa pixel</td></tr>
+<tr><td>Kumikislap nang walang laman ang animation</td><td>Kasama ang walang lamang cell sa saklaw</td><td>Itakda ang simula at panghuling frame para laktawan ang walang laman</td></tr>
+<tr><td>Mukhang humihinto ang loop</td><td>Inuulit ang unang frame sa dulo</td><td>Bawasan ng isa ang panghuling frame</td></tr>
+<tr><td>Mukhang may banding ang mga kulay</td><td>Higit sa 256 kulay sa artwork</td><td>Gumamit ng mas flat na kulay o mas maliit na laki ng output</td></tr>
+<tr><td>Mukhang matigas ang malambot na anino</td><td>Walang semi transparency ang GIF</td><td>Pumili ng solid na kulay ng background</td></tr>
+<tr><td>Napakalaki ng GIF file</td><td>Malalaking frame o maraming frame</td><td>Kalahatiin ang laki ng output at putulin ang mga frame</td></tr>
+</tbody></table>
+<p>Kung mukhang mali pa rin ang preview, buksan ang sheet sa anumang image viewer at mag-zoom in. Bilangin ang mga pose, hanapin ang walang lamang border, at tingnan kung nagdidikit ang mga frame o may puwang. Karamihan sa problema sa paghahati ay nagiging halata sa mataas na zoom, at ang ayos ay karaniwang isang numero sa grid, margin o spacing field.</p>
+</section>
+<section class="faq"><h2>Mas maraming tanong tungkol sa sprite sheet GIF</h2>
+<details><summary>Ano ang pagkakaiba ng sprite sheet at GIF?</summary><p>Ang sprite sheet ay isang still image na naglalaman ng bawat frame sa grid. Hindi ito gumagalaw nang mag-isa, ngunit hinahati ito ng game engine habang naglalaro. Ang GIF ay animation file na nag-iimbak ng mga frame nang sunod-sunod na may timing, kaya kusang nagpi-play ito sa browser at chat app. Ginagawang GIF ng tool na ito ang sheet sa pamamagitan ng paghahati ng grid at pag-encode ng mga frame nang sunod-sunod.</p></details>
+<details><summary>Bakit mukhang malabo o pixelated ang aking GIF?</summary><p>Dapat magmukhang pixelated ang pixel art, at pinapanatili ng pag-scale ng 2x o 3x na matalas ang mga pixel na iyon. Karaniwang nagmumula ang kalabuan sa JPG sheet, sa pag-scale ng fraction, o sa sheet na maliit na. Magsimula sa orihinal na PNG sa buong laki, gumamit ng whole number scaling, at tutugma ang GIF sa source artwork.</p></details>
+<details><summary>Maaari ba akong mag-export ng bahagi lamang ng malaking sheet?</summary><p>Oo. Itakda ang mga column at row para sa buong grid, pagkatapos ay gamitin ang mga opsyon sa simulang frame at panghuling frame para piliin ang saklaw na gusto mo. Ito ang normal na paraan para mag-export ng isang direction row mula sa sheet ng karakter na apat na direksyon, o isang epekto mula sa atlas.</p></details>
+<details><summary>Gumagana ba ang tool sa mga telepono at tablet?</summary><p>Oo. Tumatakbo ang maker sa modernong mobile browser, at umaangkop ang layout sa maliliit na screen na malapit ang preview at download button sa mga input. Limitado ng memorya ng device ang malalaking sheet, kaya sa lumang telepono ay makakatulong ang paggamit ng mas maliit na sheet o mas kaunting frame.</p></details>
+</section>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><strong>GIF Maker from Sprite Sheet</strong><br>Ni <a href="https://akshaypimple459.github.io/" rel="author nofollow noopener">Akshay Pimple</a></div>
+<nav><a href="/about/">Tungkol</a><a href="/contact/">Makipag-ugnayan</a><a href="/privacy-policy/">Patakaran sa Privacy</a><a href="/disclaimer/">Disclaimer</a><a href="/terms/">Mga Tuntunin</a></nav>
+</div></div></footer>
+<nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Tahanan</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/png-sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Galaw</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Tungkol</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Kontak</span></a></nav>
+<script>window.TOOL_TEXT={"loaded": "Na-load", "day": "Araw", "night": "Gabi", "framesWord": "mga frame", "loadedStatus": "Na-load ang sprite sheet. Tingnan ang preview, pagkatapos ay pindutin ang Gumawa ng GIF.", "loading": "Nilo-load ang sprite sheet sa iyong browser...", "done": "Tapos na. Handa nang i-download ang iyong GIF.", "doneShort": "Handa na ang GIF", "onlyImage": "Pumili ng image file (PNG, JPG, WebP, GIF o BMP).", "decodeError": "Hindi mabasa ang image na ito. Maaaring sira ito o hindi totoong image file.", "making": "Ginagawa ang iyong GIF sa iyong browser...", "makeError": "Hindi magawa ang GIF. Subukan ang mas kaunting frame o mas maliit na laki ng output."};</script>
+<script src="/assets/app.js?v=e2c50014" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+This site uses no third party JavaScript libraries. The GIF encoder, sprite slicing and preview code were written for this site in vanilla JavaScript and run entirely in the visitor browser.

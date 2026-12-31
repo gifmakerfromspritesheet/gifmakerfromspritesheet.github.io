@@ -1,0 +1,12 @@
+# GIF Maker from Sprite Sheet
+
+Free browser based tool that turns a sprite sheet image into an animated GIF locally, with live preview, speed control, transparent background, no upload and no sign-up.
+
+- Homepage: https://gifmakerfromspritesheet.github.io/
+- Sprite sheet to GIF: https://gifmakerfromspritesheet.github.io/sprite-sheet-to-gif/
+- PNG sprite sheet to GIF: https://gifmakerfromspritesheet.github.io/png-sprite-sheet-to-gif/
+- Animated sprite maker: https://gifmakerfromspritesheet.github.io/animated-sprite-maker/
+- Sprite sheet animator: https://gifmakerfromspritesheet.github.io/sprite-sheet-animator/
+- GIF from sprite sheet online: https://gifmakerfromspritesheet.github.io/gif-from-sprite-sheet-online/
+- About: https://gifmakerfromspritesheet.github.io/about/
+- Contact: https://gifmakerfromspritesheet.github.io/contact/
