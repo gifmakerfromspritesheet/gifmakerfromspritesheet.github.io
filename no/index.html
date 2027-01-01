@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -90,6 +90,7 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Lag GIF</button>
 <button class="quiet" id="reset-btn" type="button">Nullstill</button>
+<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Slik bruker du</button>
 </div>
 <details class="easy-details"><summary>Flere alternativer</summary>
 <div class="option-row">
@@ -135,6 +136,13 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
+<div class="howto-backdrop" id="howto-backdrop" hidden>
+<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+<div class="howto-head"><h2 id="howto-title">Slik bruker du</h2>
+<button class="quiet howto-close" id="howto-close" type="button" aria-label="Lukk">&times;</button></div>
+<ol class="howto-steps"><li>Åpne sprite sheetet ditt med knappen Åpne sprite sheet, slipp det i boksen eller lim inn med Ctrl+V. Har du ikke et sheet for hånden? Trykk på Prøv eksempel.</li><li>Still inn Kolonner og Rader slik at hver ramme ligger i sin egen celle, og still deretter Hastigheten i FPS.</li><li>Sjekk liveforhåndsvisningen. Animasjonen skal spille jevnt, uten forskyvning og uten avkuttede positurer.</li><li>Åpne om nødvendig Flere alternativer for å stille inn avstand, X- og Y-forskyvning, start- og sluttramme, pingpong rekkefølge eller utskalering.</li><li>Trykk på Lag GIF.</li><li>Trykk på Last ned GIF for å lagre den animerte GIF-en din.</li><li>Trykk på Tilbakestill for å tømme sheetet og starte på nytt.</li></ol>
+</div>
+</div>
 <div class="wrap">
 <section><h2>Hva er et spriteark?</h2><p>Et spriteark er ett enkelt bilde som inneholder mange små bilder, kalt bilder eller sprites, ordnet i et ryddig rutenett av kolonner og rader. Spillutviklere og animatører bruker spriteark fordi én fil er lettere å laste, dele og håndtere enn dusinvis av separate bilder. En gående figur, en snurrende mynt, en eksplosjonseffekt eller et blinkende ikon kan alle bo på ett ark, der hver celle holder ett trinn i bevegelsen. For å se animasjonen må bildene vises ett etter ett i jevn hastighet, og det er nøyaktig det en animert GIF gjør. Dette verktøyet kutter arket ditt i bilder, spiller dem i rekkefølge og lagrer resultatet som en standard GIF-fil som fungerer i nettlesere, chatteapper, dokumenter og spillprototyper.</p></section>
 <section><h2>Slik lager du en GIF fra et spriteark</h2><ol class="steps"><li>Åpne, slipp eller lim inn spritearkbildet ditt i boksen over. PNG-filer med gjennomsiktighet fungerer best, men JPG, WebP, GIF og BMP-ark godtas også. Du kan også trykke på Prøv eksempel for å se verktøyet arbeide med et ark med en sprettende ball.</li><li>Angi antall kolonner og rader slik at hvert bilde sitter i sin egen celle, og juster deretter hastigheten i bilder per sekund. Forhåndsvisningen oppdateres umiddelbart, så du kan se animasjonen mens du finjusterer rutenettet. Hvis bilder ser forskjøvet ut, åpne Flere alternativer og angi marg, avstand eller nøyaktig bildestørrelse.</li><li>Trykk på Lag GIF og last deretter ned den ferdige animerte GIF-en. Hele prosessen skjer i nettleseren din, så ingenting lastes opp, ingen konto er nødvendig, og GIF-en har ingen vannmerke.</li></ol></section>
@@ -243,6 +251,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Hjem</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animer</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Om oss</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Kontakt</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Lastet", "day": "Dag", "night": "Natt", "framesWord": "bilder", "loadedStatus": "Spriteark lastet. Kontroller forhåndsvisningen og trykk deretter på Lag GIF.", "loading": "Laster spriteark i nettleseren din...", "done": "Ferdig. GIF-en din er klar til nedlasting.", "doneShort": "GIF klar", "onlyImage": "Velg en bildefil (PNG, JPG, WebP, GIF eller BMP).", "decodeError": "Kunne ikke lese dette bildet. Det kan være skadet eller ikke en ekte bildefil.", "making": "Lager GIF-en din i nettleseren...", "makeError": "Kunne ikke lage GIF. Prøv færre bilder eller en mindre utstørrelse."};</script>
-<script src="/assets/app.js?v=e17369ab" defer></script>
+<script src="/assets/app.js?v=d9423cd8" defer></script>
 </body>
 </html>

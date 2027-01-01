@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -65,6 +65,7 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Make GIF</button>
 <button class="quiet" id="reset-btn" type="button">Reset</button>
+<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">How to use</button>
 </div>
 <details class="easy-details"><summary>More Options</summary>
 <div class="option-row">
@@ -110,6 +111,13 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
+<div class="howto-backdrop" id="howto-backdrop" hidden>
+<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+<div class="howto-head"><h2 id="howto-title">How to use</h2>
+<button class="quiet howto-close" id="howto-close" type="button" aria-label="Close">&times;</button></div>
+<ol class="howto-steps"><li>Open your sprite sheet with the Open Sprite Sheet button, drop it into the box, or paste it with Ctrl+V. No sheet handy? Press Try Sample.</li><li>Set Columns and Rows so each frame sits in its own cell, then set the Speed in FPS.</li><li>Check the live preview. The animation should play smoothly, with no drift and no cut off poses.</li><li>If needed, open More Options to set spacing, X and Y offset, the start and end frame range, ping-pong play order, or the output scale.</li><li>Press Make GIF.</li><li>Press Download GIF to save your animated GIF.</li><li>Press Reset to clear the sheet and start again.</li></ol>
+</div>
+</div>
 <div class="wrap"><section><h2>About this maker</h2><p>A sprite sheet animator lets you see the movement before the sheet goes into a game engine or a presentation. Load your sheet here, slice it with rows and columns, and the animation plays instantly in the live preview. Fix grid, margin, spacing or offset problems while watching the result, try normal, reverse and ping-pong playback, and when the sprite sheet animation looks right, export the same timing as a GIF in one click. Everything happens locally in your browser.</p><ul><li>Live animated preview that updates the moment you change rows, columns, speed or frame range.</li><li>Margin, spacing, X/Y offset and exact frame width and height for sheets that do not divide evenly.</li><li>Ping-pong order for bouncing, swinging and breathing motions, reverse order for opposite direction movement.</li><li>Frame range selection to animate one row, one direction or one action from a big atlas sheet.</li><li>Speed shown as FPS and delay in milliseconds, matching how engines and GIF files store timing.</li><li>Export to GIF with transparent background, loop control and crisp whole number scaling.</li></ul></section>
 <section><h2>What is a sprite sheet?</h2><p>A sprite sheet is a single image that contains many small pictures, called frames or sprites, arranged in a neat grid of columns and rows. Game developers and animators use sprite sheets because one file is easier to load, share and manage than dozens of separate images. A walking character, a spinning coin, an explosion effect or a blinking icon can all live in one sheet, with each cell holding one step of the movement. To see the animation, the frames must be shown one after another at a steady speed, which is exactly what an animated GIF does. This tool slices your sheet into frames, plays them in order, and saves the result as a standard GIF file that works in browsers, chat apps, documents and game prototypes.</p></section>
 <section><h2>How to make a GIF from a sprite sheet</h2><ol class="steps"><li>Open, drop or paste your sprite sheet image into the box above. PNG files with transparency work best, but JPG, WebP, GIF and BMP sheets are accepted too. You can also press Try Sample to see the tool work with a bouncing ball sheet.</li><li>Set the number of columns and rows so each frame sits inside its own cell, then adjust the speed in frames per second. The live preview updates instantly, so you can see the animation while you fine tune the grid. If frames look shifted, open More Options and set the margin, spacing or exact frame size.</li><li>Press Make GIF, then download the finished animated GIF. The whole process happens inside your browser, so nothing is uploaded, no account is needed, and the GIF carries no watermark.</li></ol></section>
@@ -153,6 +161,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animate</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>About</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Loaded", "day": "Day", "night": "Night", "framesWord": "frames", "loadedStatus": "Sprite sheet loaded. Check the preview, then press Make GIF.", "loading": "Loading sprite sheet in your browser...", "done": "Done. Your GIF is ready to download.", "doneShort": "GIF ready", "onlyImage": "Please choose an image file (PNG, JPG, WebP, GIF or BMP).", "decodeError": "Could not read this image. It may be damaged or not a real image file.", "making": "Making your GIF in your browser...", "makeError": "Could not make the GIF. Try fewer frames or a smaller output size."};</script>
-<script src="/assets/app.js?v=e17369ab" defer></script>
+<script src="/assets/app.js?v=d9423cd8" defer></script>
 </body>
 </html>

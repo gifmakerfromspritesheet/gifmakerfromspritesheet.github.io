@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -90,6 +90,7 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Buat GIF</button>
 <button class="quiet" id="reset-btn" type="button">Atur Ulang</button>
+<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Cara menggunakan</button>
 </div>
 <details class="easy-details"><summary>Opsi Lainnya</summary>
 <div class="option-row">
@@ -135,6 +136,13 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
+<div class="howto-backdrop" id="howto-backdrop" hidden>
+<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+<div class="howto-head"><h2 id="howto-title">Cara menggunakan</h2>
+<button class="quiet howto-close" id="howto-close" type="button" aria-label="Tutup">&times;</button></div>
+<ol class="howto-steps"><li>Buka sprite sheet Anda dengan tombol Buka Sprite Sheet, jatuhkan ke kotak, atau tempel dengan Ctrl+V. Tidak ada sheet di dekat Anda? Tekan Coba Contoh.</li><li>Atur Kolom dan Baris agar setiap bingkai berada di selnya sendiri, lalu atur Kecepatan dalam FPS.</li><li>Periksa pratinjau langsung. Animasi harus berjalan mulus, tanpa bergeser dan tanpa pose terpotong.</li><li>Jika perlu, buka Opsi Lainnya untuk mengatur jarak, geser X dan Y, rentang bingkai awal dan akhir, urutan ping-pong, atau skala keluaran.</li><li>Tekan Buat GIF.</li><li>Tekan Unduh GIF untuk menyimpan GIF animasi Anda.</li><li>Tekan Atur Ulang untuk menghapus sheet dan mulai lagi.</li></ol>
+</div>
+</div>
 <div class="wrap">
 <section><h2>Apa itu sprite sheet?</h2><p>Sprite sheet adalah satu gambar yang berisi banyak gambar kecil, yang disebut frame atau sprite, yang tersusun dalam kisi kolom dan baris yang rapi. Pengembang game dan animator menggunakan sprite sheet karena satu file lebih mudah dimuat, dibagikan, dan dikelola daripada puluhan gambar terpisah. Karakter yang berjalan, koin yang berputar, efek ledakan, atau ikon yang berkedip semuanya dapat hidup dalam satu sheet, dengan setiap sel menampung satu langkah gerakan. Untuk melihat animasinya, frame harus ditampilkan satu demi satu dengan kecepatan yang stabil, dan itulah tepatnya yang dilakukan oleh GIF animasi. Alat ini memotong sheet Anda menjadi frame, memutarnya secara berurutan, dan menyimpan hasilnya sebagai file GIF standar yang berfungsi di browser, aplikasi obrolan, dokumen, dan prototipe game.</p></section>
 <section><h2>Cara membuat GIF dari sprite sheet</h2><ol class="steps"><li>Buka, jatuhkan, atau tempel gambar sprite sheet Anda ke dalam kotak di atas. File PNG dengan transparansi bekerja paling baik, tetapi sheet JPG, WebP, GIF, dan BMP juga diterima. Anda juga dapat menekan Coba Contoh untuk melihat alat ini bekerja dengan sheet bola memantul.</li><li>Atur jumlah kolom dan baris agar setiap frame berada di dalam selnya sendiri, lalu sesuaikan kecepatan dalam frame per detik. Pratinjau langsung diperbarui seketika, sehingga Anda dapat melihat animasi sambil menyempurnakan kisi. Jika frame terlihat bergeser, buka Opsi Lainnya dan atur margin, jarak, atau ukuran frame yang tepat.</li><li>Tekan Buat GIF, lalu unduh GIF animasi yang sudah jadi. Seluruh proses terjadi di dalam browser Anda, jadi tidak ada yang diunggah, tidak diperlukan akun, dan GIF tidak membawa tanda air.</li></ol></section>
@@ -243,6 +251,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Beranda</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animasi</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Tentang</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Kontak</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Dimuat", "day": "Siang", "night": "Malam", "framesWord": "frame", "loadedStatus": "Sprite sheet dimuat. Periksa pratinjau, lalu tekan Buat GIF.", "loading": "Memuat sprite sheet di browser Anda...", "done": "Selesai. GIF Anda siap diunduh.", "doneShort": "GIF siap", "onlyImage": "Silakan pilih file gambar (PNG, JPG, WebP, GIF atau BMP).", "decodeError": "Tidak dapat membaca gambar ini. Gambar mungkin rusak atau bukan file gambar sungguhan.", "making": "Membuat GIF Anda di browser Anda...", "makeError": "Tidak dapat membuat GIF. Coba frame yang lebih sedikit atau ukuran keluaran yang lebih kecil."};</script>
-<script src="/assets/app.js?v=e17369ab" defer></script>
+<script src="/assets/app.js?v=d9423cd8" defer></script>
 </body>
 </html>

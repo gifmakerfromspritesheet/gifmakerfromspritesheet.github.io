@@ -350,6 +350,35 @@ if (typeof document !== "undefined") {
       navigator.serviceWorker.register("/sw.js").catch(function () {});
     }
 
+    var howtoBtn = document.getElementById("howto-btn");
+    var howtoBackdrop = document.getElementById("howto-backdrop");
+    var howtoClose = document.getElementById("howto-close");
+    if (howtoBtn && howtoBackdrop && howtoClose) {
+      var howtoLastFocus = null;
+      function openHowto() {
+        howtoLastFocus = document.activeElement;
+        howtoBackdrop.hidden = false;
+        howtoBtn.setAttribute("aria-expanded", "true");
+        document.body.style.overflow = "hidden";
+        howtoClose.focus();
+      }
+      function closeHowto() {
+        if (howtoBackdrop.hidden) return;
+        howtoBackdrop.hidden = true;
+        howtoBtn.setAttribute("aria-expanded", "false");
+        document.body.style.overflow = "";
+        if (howtoLastFocus && howtoLastFocus.focus) howtoLastFocus.focus();
+      }
+      howtoBtn.addEventListener("click", openHowto);
+      howtoClose.addEventListener("click", closeHowto);
+      howtoBackdrop.addEventListener("click", function (e) {
+        if (e.target === howtoBackdrop) closeHowto();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !howtoBackdrop.hidden) closeHowto();
+      });
+    }
+
     var dropzone = document.getElementById("dropzone");
     var fileInput = document.getElementById("file-input");
     var replaceInput = document.getElementById("replace-input");

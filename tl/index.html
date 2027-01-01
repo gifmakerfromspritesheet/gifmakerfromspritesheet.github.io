@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -90,6 +90,7 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Gumawa ng GIF</button>
 <button class="quiet" id="reset-btn" type="button">I-reset</button>
+<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Paano gamitin</button>
 </div>
 <details class="easy-details"><summary>Mas Maraming Opsyon</summary>
 <div class="option-row">
@@ -135,6 +136,13 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
+<div class="howto-backdrop" id="howto-backdrop" hidden>
+<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+<div class="howto-head"><h2 id="howto-title">Paano gamitin</h2>
+<button class="quiet howto-close" id="howto-close" type="button" aria-label="Isara">&times;</button></div>
+<ol class="howto-steps"><li>Buksan ang sprite sheet mo gamit ang button na Buksan ang Sprite Sheet, i-drop ito sa kahon, o i-paste gamit ang Ctrl+V. Walang sheet na malapit? Pindutin ang Subukan ang Halimbawa.</li><li>Itakda ang Mga Hanay at Mga Hilera para ang bawat frame ay nasa sarili nitong cell, pagkatapos itakda ang Bilis sa FPS.</li><li>Suriin ang live na preview. Dapat tumakbo nang maayos ang animation, walang pag-usog at walang naputol na pose.</li><li>Kung kailangan, buksan ang Higit Pang Mga Opsyon para itakda ang pagitan, offset X at Y, saklaw ng simula at dulong frame, ping-pong na ayos, o sukat ng output.</li><li>Pindutin ang Gumawa ng GIF.</li><li>Pindutin ang I-download ang GIF para i-save ang animated GIF mo.</li><li>Pindutin ang I-reset para burahin ang sheet at magsimula ulit.</li></ol>
+</div>
+</div>
 <div class="wrap">
 <section><h2>Ano ang sprite sheet?</h2><p>Ang sprite sheet ay isang image na naglalaman ng maraming maliliit na larawan, na tinatawag na mga frame o sprite, na nakaayos sa maayos na grid ng mga column at row. Ginagamit ng mga game developer at animator ang mga sprite sheet dahil mas madaling i-load, ibahagi at pamahalaan ang isang file kaysa dose-dosenang hiwalay na image. Ang naglalakad na karakter, umiikot na barya, epekto ng pagsabog o kumikislap na icon ay maaaring manirahan sa isang sheet, na ang bawat cell ay may isang hakbang ng galaw. Para makita ang animation, kailangang ipakita ang mga frame nang sunod-sunod sa matatag na bilis, na siyang ginagawa ng animated GIF. Hinahati ng tool na ito ang iyong sheet sa mga frame, pini-play ang mga ito nang sunod-sunod, at sine-save ang resulta bilang karaniwang GIF file na gumagana sa mga browser, chat app, dokumento at game prototype.</p></section>
 <section><h2>Paano gumawa ng GIF mula sa sprite sheet</h2><ol class="steps"><li>Buksan, ihulog o i-paste ang iyong sprite sheet image sa kahon sa itaas. Pinakamahusay ang mga PNG file na may transparency, ngunit tinatanggap din ang mga sheet na JPG, WebP, GIF at BMP. Maaari mo ring pindutin ang Subukan ang Sample para makita ang tool na gumagana sa sheet ng tumatalbog na bola.</li><li>Itakda ang bilang ng mga column at row para ang bawat frame ay nasa sarili nitong cell, pagkatapos ay ayusin ang bilis sa frames per second. Agad na nag-a-update ang live preview, kaya makikita mo ang animation habang inaayos mo ang grid. Kung mukhang nalihis ang mga frame, buksan ang Mas Maraming Opsyon at itakda ang margin, spacing o eksaktong laki ng frame.</li><li>Pindutin ang Gumawa ng GIF, pagkatapos ay i-download ang tapos na animated GIF. Ang buong proseso ay nangyayari sa loob ng iyong browser, kaya walang ina-upload, walang kailangang account, at walang watermark ang GIF.</li></ol></section>
@@ -243,6 +251,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Tahanan</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Galaw</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Tungkol</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Kontak</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Na-load", "day": "Araw", "night": "Gabi", "framesWord": "mga frame", "loadedStatus": "Na-load ang sprite sheet. Tingnan ang preview, pagkatapos ay pindutin ang Gumawa ng GIF.", "loading": "Nilo-load ang sprite sheet sa iyong browser...", "done": "Tapos na. Handa nang i-download ang iyong GIF.", "doneShort": "Handa na ang GIF", "onlyImage": "Pumili ng image file (PNG, JPG, WebP, GIF o BMP).", "decodeError": "Hindi mabasa ang image na ito. Maaaring sira ito o hindi totoong image file.", "making": "Ginagawa ang iyong GIF sa iyong browser...", "makeError": "Hindi magawa ang GIF. Subukan ang mas kaunting frame o mas maliit na laki ng output."};</script>
-<script src="/assets/app.js?v=e17369ab" defer></script>
+<script src="/assets/app.js?v=d9423cd8" defer></script>
 </body>
 </html>

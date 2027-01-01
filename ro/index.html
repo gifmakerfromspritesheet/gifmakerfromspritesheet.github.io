@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=04dd5592">
+<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -90,6 +90,7 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Creează GIF</button>
 <button class="quiet" id="reset-btn" type="button">Resetează</button>
+<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Cum se folosește</button>
 </div>
 <details class="easy-details"><summary>Mai multe opțiuni</summary>
 <div class="option-row">
@@ -135,6 +136,13 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
+<div class="howto-backdrop" id="howto-backdrop" hidden>
+<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+<div class="howto-head"><h2 id="howto-title">Cum se folosește</h2>
+<button class="quiet howto-close" id="howto-close" type="button" aria-label="Închide">&times;</button></div>
+<ol class="howto-steps"><li>Deschide sprite sheet-ul cu butonul Deschide sprite sheet, trage-l în casetă sau lipește-l cu Ctrl+V. Nu ai un sheet la îndemână? Apasă Încearcă exemplul.</li><li>Setează Coloanele și Rândurile astfel încât fiecare cadru să fie în celula lui, apoi setează Viteza în FPS.</li><li>Verifică previzualizarea live. Animația trebuie să ruleze lin, fără deplasare și fără poziții tăiate.</li><li>Dacă este nevoie, deschide Mai multe opțiuni pentru a seta spațierea, decalajul X și Y, intervalul cadrelor de început și sfârșit, ordinea ping-pong sau scara de ieșire.</li><li>Apasă Creează GIF.</li><li>Apasă Descarcă GIF pentru a salva GIF-ul animat.</li><li>Apasă Resetează pentru a șterge sheet-ul și a începe din nou.</li></ol>
+</div>
+</div>
 <div class="wrap">
 <section><h2>Ce este o foaie sprite?</h2><p>O foaie sprite este o singură imagine care conține multe imagini mici, numite cadre sau sprite-uri, aranjate într-o grilă ordonată de coloane și rânduri. Dezvoltatorii de jocuri și animatorii folosesc foi sprite deoarece un singur fișier este mai ușor de încărcat, partajat și gestionat decât zeci de imagini separate. Un personaj care merge, o monedă care se rotește, un efect de explozie sau o pictogramă care clipește pot trăi toate într-o singură foaie, fiecare celulă conținând un pas al mișcării. Pentru a vedea animația, cadrele trebuie afișate unul după altul cu o viteză constantă, iar asta face exact un GIF animat. Acest instrument taie foaia în cadre, le redă în ordine și salvează rezultatul ca fișier GIF standard, care funcționează în browsere, aplicații de chat, documente și prototipuri de jocuri.</p></section>
 <section><h2>Cum creezi un GIF dintr-o foaie sprite</h2><ol class="steps"><li>Deschide, trage sau lipește imaginea foii sprite în caseta de mai sus. Fișierele PNG cu transparență funcționează cel mai bine, dar sunt acceptate și foi JPG, WebP, GIF și BMP. Poți apăsa și Încearcă exemplul pentru a vedea instrumentul lucrând cu o foaie cu o minge care sare.</li><li>Setează numărul de coloane și rânduri astfel încât fiecare cadru să stea în propria celulă, apoi ajustează viteza în cadre pe secundă. Previzualizarea live se actualizează instantaneu, astfel încât poți vedea animația în timp ce reglezi fin grila. Dacă cadrele par deplasate, deschide Mai multe opțiuni și setează marginea, spațierea sau dimensiunea exactă a cadrului.</li><li>Apasă Creează GIF, apoi descarcă GIF-ul animat terminat. Întregul proces are loc în browserul tău, astfel încât nimic nu este încărcat, nu este necesar niciun cont, iar GIF-ul nu are filigran.</li></ol></section>
@@ -243,6 +251,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Acasă</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animare</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Despre</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Încărcat", "day": "Zi", "night": "Noapte", "framesWord": "cadre", "loadedStatus": "Foaia sprite este încărcată. Verifică previzualizarea, apoi apasă Creează GIF.", "loading": "Se încarcă foaia sprite în browserul tău...", "done": "Gata. GIF-ul tău este pregătit pentru descărcare.", "doneShort": "GIF pregătit", "onlyImage": "Alege un fișier imagine (PNG, JPG, WebP, GIF sau BMP).", "decodeError": "Această imagine nu a putut fi citită. Poate fi deteriorată sau nu este un fișier imagine real.", "making": "Se creează GIF-ul în browserul tău...", "makeError": "GIF-ul nu a putut fi creat. Încearcă mai puține cadre sau o dimensiune de ieșire mai mică."};</script>
-<script src="/assets/app.js?v=e17369ab" defer></script>
+<script src="/assets/app.js?v=d9423cd8" defer></script>
 </body>
 </html>
