@@ -1,4 +1,4 @@
-const CACHE = "spritegif-v2";
+const CACHE = "spritegif-v3";
 const CORE = ["/", "/assets/style.css", "/assets/app.js", "/favicon.svg", "/manifest.webmanifest"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

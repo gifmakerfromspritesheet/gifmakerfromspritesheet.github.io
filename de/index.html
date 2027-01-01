@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
+<link rel="stylesheet" href="/assets/style.css?v=9e4661cc">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -61,7 +61,8 @@
 <main>
 <div class="hero"><div class="wrap"><h1>GIF aus Sprite Sheet erstellen</h1><p>Verwandeln Sie ein einzelnes Sprite Sheet Bild in wenigen Sekunden in ein flüssiges animiertes GIF. Alles läuft in Ihrem Browser, Ihre Grafik verlässt Ihr Gerät also nie.</p><span class="trust-pill">100% privat, kein Upload</span></div></div>
 
-<div class="wrap"><div class="tool-card">
+<div class="wrap"><div class="howto-row"><button class="howto-btn" id="howto-btn" type="button" aria-pressed="false">&#9654; So nutzt du das Tool</button></div>
+<div class="tool-card">
 <div class="tool-grid">
 <div>
 <div class="dropzone" id="dropzone">
@@ -90,7 +91,6 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>GIF erstellen</button>
 <button class="quiet" id="reset-btn" type="button">Zurücksetzen</button>
-<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Anleitung</button>
 </div>
 <details class="easy-details"><summary>Mehr Optionen</summary>
 <div class="option-row">
@@ -136,13 +136,8 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
-<div class="howto-backdrop" id="howto-backdrop" hidden>
-<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
-<div class="howto-head"><h2 id="howto-title">Anleitung</h2>
-<button class="quiet howto-close" id="howto-close" type="button" aria-label="Schließen">&times;</button></div>
-<ol class="howto-steps"><li>Öffne dein Sprite Sheet mit der Schaltfläche Sprite Sheet öffnen, ziehe es in das Feld oder füge es mit Strg+V ein. Kein Sheet zur Hand? Tippe auf Beispiel testen.</li><li>Stelle Spalten und Zeilen so ein, dass jedes Bild in seiner eigenen Zelle sitzt, und stelle dann die Geschwindigkeit in FPS ein.</li><li>Prüfe die Live-Vorschau. Die Animation sollte ruhig laufen, ohne Drift und ohne abgeschnittene Posen.</li><li>Öffne bei Bedarf Weitere Optionen, um Abstand, X- und Y-Versatz, Start- und Endbild, Ping-Pong Reihenfolge oder die Ausgabeskalierung einzustellen.</li><li>Tippe auf GIF erstellen.</li><li>Tippe auf GIF herunterladen, um dein animiertes GIF zu speichern.</li><li>Tippe auf Zurücksetzen, um das Sheet zu löschen und neu zu starten.</li></ol>
-</div>
-</div>
+<div class="howto-tip" id="howto-tip" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="howto-data">{"steps": ["Öffne dein Sprite Sheet mit der Schaltfläche Sprite Sheet öffnen, ziehe es in das Feld oder füge es mit Strg+V ein. Kein Sheet zur Hand? Tippe auf Beispiel testen.", "Stelle Spalten und Zeilen so ein, dass jedes Bild in seiner eigenen Zelle sitzt, und stelle dann die Geschwindigkeit in FPS ein.", "Prüfe die Live-Vorschau. Die Animation sollte ruhig laufen, ohne Drift und ohne abgeschnittene Posen.", "Öffne bei Bedarf Weitere Optionen, um Abstand, X- und Y-Versatz, Start- und Endbild, Ping-Pong Reihenfolge oder die Ausgabeskalierung einzustellen.", "Tippe auf GIF erstellen.", "Tippe auf GIF herunterladen, um dein animiertes GIF zu speichern.", "Tippe auf Zurücksetzen, um das Sheet zu löschen und neu zu starten."], "stop": "Tour stoppen", "ready": "Bereit, das Tool zu nutzen!", "stopped": "Tour gestoppt"}</script>
 <div class="wrap">
 <section><h2>Was ist ein Sprite Sheet?</h2><p>Ein Sprite Sheet ist ein einzelnes Bild, das viele kleine Bilder enthält, die Frames oder Sprites genannt werden und in einem ordentlichen Raster aus Spalten und Reihen angeordnet sind. Spieleentwickler und Animatoren nutzen Sprite Sheets, weil eine Datei leichter zu laden, zu teilen und zu verwalten ist als Dutzende einzelner Bilder. Eine laufende Figur, eine drehende Münze, ein Explosionseffekt oder ein blinkendes Symbol können alle in einem Sheet leben, wobei jede Zelle einen Schritt der Bewegung enthält. Um die Animation zu sehen, müssen die Frames nacheinander in gleichmäßigem Tempo gezeigt werden, und genau das tut ein animiertes GIF. Dieses Tool schneidet Ihr Sheet in Frames, spielt sie in der richtigen Reihenfolge ab und speichert das Ergebnis als Standard GIF Datei, die in Browsern, Chat Apps, Dokumenten und Spieleprototypen funktioniert.</p></section>
 <section><h2>So erstellen Sie ein GIF aus einem Sprite Sheet</h2><ol class="steps"><li>Öffnen, ziehen oder fügen Sie Ihr Sprite Sheet Bild in die Box oben ein. PNG Dateien mit Transparenz funktionieren am besten, aber JPG, WebP, GIF und BMP Sheets werden auch akzeptiert. Sie können auch Beispiel testen drücken, um das Tool mit einem hüpfenden Ball Sheet zu sehen.</li><li>Stellen Sie die Anzahl der Spalten und Reihen so ein, dass jeder Frame in seiner eigenen Zelle sitzt, und passen Sie dann das Tempo in Frames pro Sekunde an. Die Live Vorschau wird sofort aktualisiert, sodass Sie die Animation sehen, während Sie das Raster fein einstellen. Wenn Frames verschoben aussehen, öffnen Sie Mehr Optionen und stellen Sie Rand, Abstand oder die genaue Frame Größe ein.</li><li>Drücken Sie GIF erstellen und laden Sie dann das fertige animierte GIF herunter. Der ganze Vorgang geschieht in Ihrem Browser, es wird also nichts hochgeladen, kein Konto ist nötig und das GIF trägt kein Wasserzeichen.</li></ol></section>
@@ -251,6 +246,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Start</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Anim.</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Info</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Kontakt</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Geladen", "day": "Tag", "night": "Nacht", "framesWord": "Frames", "loadedStatus": "Sprite Sheet geladen. Prüfen Sie die Vorschau und drücken Sie dann GIF erstellen.", "loading": "Sprite Sheet wird in Ihrem Browser geladen...", "done": "Fertig. Ihr GIF kann heruntergeladen werden.", "doneShort": "GIF bereit", "onlyImage": "Bitte wählen Sie eine Bilddatei (PNG, JPG, WebP, GIF oder BMP).", "decodeError": "Dieses Bild konnte nicht gelesen werden. Es ist vielleicht beschädigt oder keine echte Bilddatei.", "making": "Ihr GIF wird in Ihrem Browser erstellt...", "makeError": "Das GIF konnte nicht erstellt werden. Versuchen Sie weniger Frames oder eine kleinere Ausgabegröße."};</script>
-<script src="/assets/app.js?v=d9423cd8" defer></script>
+<script src="/assets/app.js?v=02076b97" defer></script>
 </body>
 </html>

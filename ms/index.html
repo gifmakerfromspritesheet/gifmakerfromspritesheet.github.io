@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
+<link rel="stylesheet" href="/assets/style.css?v=9e4661cc">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -61,7 +61,8 @@
 <main>
 <div class="hero"><div class="wrap"><h1>Pembuat GIF dari Helaian Sprite</h1><p>Tukar satu imej helaian sprite menjadi GIF animasi yang lancar dalam beberapa saat. Semuanya berjalan dalam pelayar anda, jadi karya seni anda tidak pernah meninggalkan peranti anda.</p><span class="trust-pill">100% Peribadi, Tiada Muat Naik</span></div></div>
 
-<div class="wrap"><div class="tool-card">
+<div class="wrap"><div class="howto-row"><button class="howto-btn" id="howto-btn" type="button" aria-pressed="false">&#9654; Cara menggunakan alat</button></div>
+<div class="tool-card">
 <div class="tool-grid">
 <div>
 <div class="dropzone" id="dropzone">
@@ -90,7 +91,6 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Buat GIF</button>
 <button class="quiet" id="reset-btn" type="button">Tetapkan Semula</button>
-<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Cara menggunakan</button>
 </div>
 <details class="easy-details"><summary>Pilihan Lain</summary>
 <div class="option-row">
@@ -136,13 +136,8 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
-<div class="howto-backdrop" id="howto-backdrop" hidden>
-<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
-<div class="howto-head"><h2 id="howto-title">Cara menggunakan</h2>
-<button class="quiet howto-close" id="howto-close" type="button" aria-label="Tutup">&times;</button></div>
-<ol class="howto-steps"><li>Buka sprite sheet anda dengan butang Buka Sprite Sheet, lepaskannya ke dalam kotak, atau tampal dengan Ctrl+V. Tiada sheet di tangan? Tekan Cuba Contoh.</li><li>Tetapkan Lajur dan Baris supaya setiap bingkai berada dalam selnya sendiri, kemudian tetapkan Kelajuan dalam FPS.</li><li>Semak pratonton langsung. Animasi patut bermain lancar, tanpa beralih dan tanpa pose terpotong.</li><li>Jika perlu, buka Pilihan Lanjut untuk menetapkan jarak, ofset X dan Y, julat bingkai mula dan akhir, susunan ping-pong, atau skala output.</li><li>Tekan Buat GIF.</li><li>Tekan Muat Turun GIF untuk menyimpan GIF animasi anda.</li><li>Tekan Set Semula untuk mengosongkan sheet dan mula semula.</li></ol>
-</div>
-</div>
+<div class="howto-tip" id="howto-tip" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="howto-data">{"steps": ["Buka sprite sheet anda dengan butang Buka Sprite Sheet, lepaskannya ke dalam kotak, atau tampal dengan Ctrl+V. Tiada sheet di tangan? Tekan Cuba Contoh.", "Tetapkan Lajur dan Baris supaya setiap bingkai berada dalam selnya sendiri, kemudian tetapkan Kelajuan dalam FPS.", "Semak pratonton langsung. Animasi patut bermain lancar, tanpa beralih dan tanpa pose terpotong.", "Jika perlu, buka Pilihan Lanjut untuk menetapkan jarak, ofset X dan Y, julat bingkai mula dan akhir, susunan ping-pong, atau skala output.", "Tekan Buat GIF.", "Tekan Muat Turun GIF untuk menyimpan GIF animasi anda.", "Tekan Set Semula untuk mengosongkan sheet dan mula semula."], "stop": "Hentikan lawatan", "ready": "Sedia menggunakan alat!", "stopped": "Lawatan dihentikan"}</script>
 <div class="wrap">
 <section><h2>Apakah helaian sprite?</h2><p>Helaian sprite ialah satu imej yang mengandungi banyak gambar kecil, yang dipanggil bingkai atau sprite, yang disusun dalam grid lajur dan baris yang kemas. Pembangun permainan dan juruanimasi menggunakan helaian sprite kerana satu fail lebih mudah dimuatkan, dikongsi dan diuruskan daripada berpuluh-puluh imej berasingan. Watak yang berjalan, syiling yang berputar, kesan letupan atau ikon yang berkelip semuanya boleh hidup dalam satu helaian, dengan setiap sel memegang satu langkah pergerakan. Untuk melihat animasi, bingkai mesti ditunjukkan satu demi satu pada kelajuan yang stabil, dan itulah tepatnya yang dilakukan oleh GIF animasi. Alat ini menghiris helaian anda menjadi bingkai, memainkannya mengikut susunan, dan menyimpan hasilnya sebagai fail GIF standard yang berfungsi dalam pelayar, aplikasi sembang, dokumen dan prototaip permainan.</p></section>
 <section><h2>Cara membuat GIF dari helaian sprite</h2><ol class="steps"><li>Buka, lepaskan atau tampal imej helaian sprite anda ke dalam kotak di atas. Fail PNG dengan kelutsinaran berfungsi paling baik, tetapi helaian JPG, WebP, GIF dan BMP juga diterima. Anda juga boleh menekan Cuba Sampel untuk melihat alat ini berfungsi dengan helaian bola melantun.</li><li>Tetapkan bilangan lajur dan baris supaya setiap bingkai berada di dalam selnya sendiri, kemudian laraskan kelajuan dalam bingkai sesaat. Pratonton langsung dikemas kini serta-merta, jadi anda boleh melihat animasi semasa anda memperhalus grid. Jika bingkai kelihatan beralih, buka Pilihan Lain dan tetapkan margin, jarak atau saiz bingkai yang tepat.</li><li>Tekan Buat GIF, kemudian muat turun GIF animasi yang telah siap. Seluruh proses berlaku di dalam pelayar anda, jadi tiada apa-apa yang dimuat naik, tiada akaun diperlukan, dan GIF tidak membawa tanda air.</li></ol></section>
@@ -251,6 +246,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Utama</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animasi</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Perihal</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Hubungi</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Dimuatkan", "day": "Siang", "night": "Malam", "framesWord": "bingkai", "loadedStatus": "Helaian sprite dimuatkan. Semak pratonton, kemudian tekan Buat GIF.", "loading": "Memuatkan helaian sprite dalam pelayar anda...", "done": "Siap. GIF anda sedia untuk dimuat turun.", "doneShort": "GIF sedia", "onlyImage": "Sila pilih fail imej (PNG, JPG, WebP, GIF atau BMP).", "decodeError": "Tidak dapat membaca imej ini. Ia mungkin rosak atau bukan fail imej sebenar.", "making": "Membuat GIF anda dalam pelayar anda...", "makeError": "Tidak dapat membuat GIF. Cuba bingkai yang lebih sedikit atau saiz output yang lebih kecil."};</script>
-<script src="/assets/app.js?v=d9423cd8" defer></script>
+<script src="/assets/app.js?v=02076b97" defer></script>
 </body>
 </html>

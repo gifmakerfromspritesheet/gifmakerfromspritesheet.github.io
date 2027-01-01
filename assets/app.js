@@ -350,32 +350,96 @@ if (typeof document !== "undefined") {
       navigator.serviceWorker.register("/sw.js").catch(function () {});
     }
 
+    /* Guided tour: auto-advancing in place highlights, no modal. */
     var howtoBtn = document.getElementById("howto-btn");
-    var howtoBackdrop = document.getElementById("howto-backdrop");
-    var howtoClose = document.getElementById("howto-close");
-    if (howtoBtn && howtoBackdrop && howtoClose) {
-      var howtoLastFocus = null;
-      function openHowto() {
-        howtoLastFocus = document.activeElement;
-        howtoBackdrop.hidden = false;
-        howtoBtn.setAttribute("aria-expanded", "true");
-        document.body.style.overflow = "hidden";
-        howtoClose.focus();
+    var howtoTip = document.getElementById("howto-tip");
+    var howtoDataEl = document.getElementById("howto-data");
+    if (howtoBtn && howtoTip && howtoDataEl) {
+      var tourData = {};
+      try { tourData = JSON.parse(howtoDataEl.textContent || "{}"); } catch (e) { tourData = {}; }
+      var tourSteps = Array.isArray(tourData.steps) ? tourData.steps : [];
+      var tourTargets = [
+        ["#dropzone", "#loaded-info"],
+        [".beginner-row"],
+        [".result-panel"],
+        [".easy-details"],
+        ["#make-btn"],
+        ["#download-btn", ".result-panel"],
+        ["#reset-btn"]
+      ];
+      var tourStartLabel = howtoBtn.textContent;
+      var tourRow = howtoBtn.parentElement;
+      var tourActive = false;
+      var tourTimer = null;
+      var tourTipTimer = null;
+      var tourHighlighted = null;
+      function tourVisible(el) {
+        if (!el) return false;
+        var r = el.getBoundingClientRect();
+        if (r.width <= 0 || r.height <= 0) return false;
+        var cs = window.getComputedStyle(el);
+        return cs.display !== "none" && cs.visibility !== "hidden";
       }
-      function closeHowto() {
-        if (howtoBackdrop.hidden) return;
-        howtoBackdrop.hidden = true;
-        howtoBtn.setAttribute("aria-expanded", "false");
-        document.body.style.overflow = "";
-        if (howtoLastFocus && howtoLastFocus.focus) howtoLastFocus.focus();
+      function tourTarget(i) {
+        var sels = tourTargets[i] || [];
+        for (var s = 0; s < sels.length; s++) {
+          var el = document.querySelector(sels[s]);
+          if (tourVisible(el)) return el;
+        }
+        return null;
       }
-      howtoBtn.addEventListener("click", openHowto);
-      howtoClose.addEventListener("click", closeHowto);
-      howtoBackdrop.addEventListener("click", function (e) {
-        if (e.target === howtoBackdrop) closeHowto();
+      function tourClearHighlight() {
+        if (tourHighlighted) tourHighlighted.classList.remove("howto-highlight");
+        tourHighlighted = null;
+      }
+      function tourShowTip(text) {
+        clearTimeout(tourTipTimer);
+        howtoTip.textContent = text;
+        howtoTip.hidden = false;
+      }
+      function tourEnd(message, showMs) {
+        tourActive = false;
+        clearTimeout(tourTimer);
+        tourClearHighlight();
+        howtoBtn.textContent = tourStartLabel;
+        howtoBtn.setAttribute("aria-pressed", "false");
+        if (tourRow) tourRow.classList.remove("touring");
+        if (message) {
+          tourShowTip(message);
+          tourTipTimer = setTimeout(function () { howtoTip.hidden = true; }, showMs || 2000);
+        } else {
+          howtoTip.hidden = true;
+        }
+      }
+      function tourShowStep(i) {
+        if (!tourActive) return;
+        if (i >= tourSteps.length) { tourEnd(tourData.ready || "Ready to use the tool!", 2600); return; }
+        var el = tourTarget(i);
+        if (!el) { tourShowStep(i + 1); return; }
+        tourClearHighlight();
+        tourHighlighted = el;
+        el.classList.add("howto-highlight");
+        tourShowTip("\u2066" + (i + 1) + "/" + tourSteps.length + "\u2069 " + tourSteps[i]);
+        try { el.scrollIntoView({ behavior: "smooth", block: "center" }); }
+        catch (e) { el.scrollIntoView(); }
+        clearTimeout(tourTimer);
+        tourTimer = setTimeout(function () { tourShowStep(i + 1); }, 3000);
+      }
+      function tourStart() {
+        if (tourActive || !tourSteps.length) return;
+        tourActive = true;
+        clearTimeout(tourTipTimer);
+        howtoBtn.textContent = "\u25a0 " + (tourData.stop || "Stop Tour");
+        howtoBtn.setAttribute("aria-pressed", "true");
+        if (tourRow) tourRow.classList.add("touring");
+        tourShowStep(0);
+      }
+      howtoBtn.addEventListener("click", function () {
+        if (tourActive) tourEnd(tourData.stopped || "Tour stopped", 1800);
+        else tourStart();
       });
       document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && !howtoBackdrop.hidden) closeHowto();
+        if (e.key === "Escape" && tourActive) tourEnd(tourData.stopped || "Tour stopped", 1800);
       });
     }
 

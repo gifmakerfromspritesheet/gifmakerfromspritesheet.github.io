@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
+<link rel="stylesheet" href="/assets/style.css?v=9e4661cc">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -61,7 +61,8 @@
 <main>
 <div class="hero"><div class="wrap"><h1>Creador de GIF desde una hoja de sprites</h1><p>Convierte una sola imagen de hoja de sprites en un GIF animado suave en segundos. Todo funciona en tu navegador, así que tu arte nunca sale de tu dispositivo.</p><span class="trust-pill">100% privado, cero subidas</span></div></div>
 
-<div class="wrap"><div class="tool-card">
+<div class="wrap"><div class="howto-row"><button class="howto-btn" id="howto-btn" type="button" aria-pressed="false">&#9654; Cómo usar la herramienta</button></div>
+<div class="tool-card">
 <div class="tool-grid">
 <div>
 <div class="dropzone" id="dropzone">
@@ -90,7 +91,6 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Crear GIF</button>
 <button class="quiet" id="reset-btn" type="button">Restablecer</button>
-<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Cómo usar</button>
 </div>
 <details class="easy-details"><summary>Más opciones</summary>
 <div class="option-row">
@@ -136,13 +136,8 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
-<div class="howto-backdrop" id="howto-backdrop" hidden>
-<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
-<div class="howto-head"><h2 id="howto-title">Cómo usar</h2>
-<button class="quiet howto-close" id="howto-close" type="button" aria-label="Cerrar">&times;</button></div>
-<ol class="howto-steps"><li>Abre tu hoja de sprites con el botón Abrir hoja de sprites, suéltala en el cuadro o pégala con Ctrl+V. ¿No tienes una a mano? Pulsa Probar ejemplo.</li><li>Define Columnas y Filas para que cada fotograma quede en su propia celda y luego ajusta la Velocidad en FPS.</li><li>Revisa la vista previa en vivo. La animación debe reproducirse suave, sin desplazamientos ni poses cortadas.</li><li>Si hace falta, abre Más opciones para definir el espaciado, el desplazamiento X e Y, el rango de fotogramas inicial y final, el orden ida y vuelta o la escala de salida.</li><li>Pulsa Crear GIF.</li><li>Pulsa Descargar GIF para guardar tu GIF animado.</li><li>Pulsa Restablecer para borrar la hoja y empezar de nuevo.</li></ol>
-</div>
-</div>
+<div class="howto-tip" id="howto-tip" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="howto-data">{"steps": ["Abre tu hoja de sprites con el botón Abrir hoja de sprites, suéltala en el cuadro o pégala con Ctrl+V. ¿No tienes una a mano? Pulsa Probar ejemplo.", "Define Columnas y Filas para que cada fotograma quede en su propia celda y luego ajusta la Velocidad en FPS.", "Revisa la vista previa en vivo. La animación debe reproducirse suave, sin desplazamientos ni poses cortadas.", "Si hace falta, abre Más opciones para definir el espaciado, el desplazamiento X e Y, el rango de fotogramas inicial y final, el orden ida y vuelta o la escala de salida.", "Pulsa Crear GIF.", "Pulsa Descargar GIF para guardar tu GIF animado.", "Pulsa Restablecer para borrar la hoja y empezar de nuevo."], "stop": "Detener recorrido", "ready": "¡Listo para usar la herramienta!", "stopped": "Recorrido detenido"}</script>
 <div class="wrap">
 <section><h2>¿Qué es una hoja de sprites?</h2><p>Una hoja de sprites es una sola imagen que contiene muchas imágenes pequeñas, llamadas fotogramas o sprites, ordenadas en una cuadrícula ordenada de columnas y filas. Los desarrolladores de juegos y los animadores usan hojas de sprites porque un solo archivo es más fácil de cargar, compartir y gestionar que decenas de imágenes separadas. Un personaje que camina, una moneda que gira, un efecto de explosión o un icono que parpadea pueden vivir en una sola hoja, con cada celda guardando un paso del movimiento. Para ver la animación, los fotogramas deben mostrarse uno tras otro a una velocidad constante, que es exactamente lo que hace un GIF animado. Esta herramienta corta tu hoja en fotogramas, los reproduce en orden y guarda el resultado como un archivo GIF estándar que funciona en navegadores, aplicaciones de chat, documentos y prototipos de juegos.</p></section>
 <section><h2>Cómo crear un GIF desde una hoja de sprites</h2><ol class="steps"><li>Abre, suelta o pega tu imagen de hoja de sprites en el cuadro de arriba. Los archivos PNG con transparencia funcionan mejor, pero también se aceptan hojas JPG, WebP, GIF y BMP. También puedes pulsar Probar ejemplo para ver la herramienta funcionar con una hoja de una pelota que rebota.</li><li>Define el número de columnas y filas para que cada fotograma quede dentro de su propia celda y luego ajusta la velocidad en fotogramas por segundo. La vista previa en vivo se actualiza al instante, así puedes ver la animación mientras ajustas la cuadrícula. Si los fotogramas se ven desplazados, abre Más opciones y define el margen, el espaciado o el tamaño exacto del fotograma.</li><li>Pulsa Crear GIF y luego descarga el GIF animado terminado. Todo el proceso ocurre dentro de tu navegador, así que no se sube nada, no se necesita ninguna cuenta y el GIF no lleva marca de agua.</li></ol></section>
@@ -251,6 +246,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Inicio</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animar</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Info</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Correo</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Cargado", "day": "Día", "night": "Noche", "framesWord": "fotogramas", "loadedStatus": "Hoja de sprites cargada. Revisa la vista previa y luego pulsa Crear GIF.", "loading": "Cargando la hoja de sprites en tu navegador...", "done": "Listo. Tu GIF está listo para descargar.", "doneShort": "GIF listo", "onlyImage": "Elige un archivo de imagen (PNG, JPG, WebP, GIF o BMP).", "decodeError": "No se pudo leer esta imagen. Puede estar dañada o no ser un archivo de imagen real.", "making": "Creando tu GIF en tu navegador...", "makeError": "No se pudo crear el GIF. Prueba con menos fotogramas o un tamaño de salida menor."};</script>
-<script src="/assets/app.js?v=d9423cd8" defer></script>
+<script src="/assets/app.js?v=02076b97" defer></script>
 </body>
 </html>

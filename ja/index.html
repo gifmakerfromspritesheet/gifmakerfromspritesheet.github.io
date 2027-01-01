@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
+<link rel="stylesheet" href="/assets/style.css?v=9e4661cc">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -61,7 +61,8 @@
 <main>
 <div class="hero"><div class="wrap"><h1>スプライトシートからGIF作成</h1><p>1枚のスプライトシート画像を、数秒で滑らかなアニメーションGIFに変換できます。すべての処理はブラウザ内で行われるため、作品がデバイスの外に出ることはありません。</p><span class="trust-pill">100%プライベート、アップロードゼロ</span></div></div>
 
-<div class="wrap"><div class="tool-card">
+<div class="wrap"><div class="howto-row"><button class="howto-btn" id="howto-btn" type="button" aria-pressed="false">&#9654; ツールの使い方</button></div>
+<div class="tool-card">
 <div class="tool-grid">
 <div>
 <div class="dropzone" id="dropzone">
@@ -90,7 +91,6 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>GIFを作成</button>
 <button class="quiet" id="reset-btn" type="button">リセット</button>
-<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">使い方</button>
 </div>
 <details class="easy-details"><summary>その他のオプション</summary>
 <div class="option-row">
@@ -136,13 +136,8 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
-<div class="howto-backdrop" id="howto-backdrop" hidden>
-<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
-<div class="howto-head"><h2 id="howto-title">使い方</h2>
-<button class="quiet howto-close" id="howto-close" type="button" aria-label="閉じる">&times;</button></div>
-<ol class="howto-steps"><li>「スプライトシートを開く」ボタンでシートを開くか、ボックスにドロップするか、Ctrl+Vで貼り付けます。シートが手元にない場合は「サンプルを試す」を押してください。</li><li>各フレームが自分のセルに入るように「列」と「行」を設定し、「速度」をFPSで設定します。</li><li>ライブプレビューを確認します。ずれやポーズの切れがなく、なめらかに再生されるはずです。</li><li>必要な場合は「その他のオプション」を開き、間隔、XとYのオフセット、開始と終了のフレーム範囲、ピンポン再生順、出力スケールを設定します。</li><li>「GIFを作成」を押します。</li><li>「GIFをダウンロード」を押して、アニメーションGIFを保存します。</li><li>「リセット」を押すとシートが消えて、最初からやり直せます。</li></ol>
-</div>
-</div>
+<div class="howto-tip" id="howto-tip" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="howto-data">{"steps": ["「スプライトシートを開く」ボタンでシートを開くか、ボックスにドロップするか、Ctrl+Vで貼り付けます。シートが手元にない場合は「サンプルを試す」を押してください。", "各フレームが自分のセルに入るように「列」と「行」を設定し、「速度」をFPSで設定します。", "ライブプレビューを確認します。ずれやポーズの切れがなく、なめらかに再生されるはずです。", "必要な場合は「その他のオプション」を開き、間隔、XとYのオフセット、開始と終了のフレーム範囲、ピンポン再生順、出力スケールを設定します。", "「GIFを作成」を押します。", "「GIFをダウンロード」を押して、アニメーションGIFを保存します。", "「リセット」を押すとシートが消えて、最初からやり直せます。"], "stop": "ツアーを停止", "ready": "ツールを使う準備ができました！", "stopped": "ツアーを停止しました"}</script>
 <div class="wrap">
 <section><h2>スプライトシートとは何ですか？</h2><p>スプライトシートは、フレームやスプライトと呼ばれる小さな絵をたくさん含み、列と行の整然としたグリッドに並べた1枚の画像です。ゲーム開発者やアニメーターがスプライトシートを使うのは、何十枚もの別々の画像よりも、1つのファイルの方が読み込み、共有、管理が簡単だからです。歩くキャラクター、回転するコイン、爆発エフェクト、点滅するアイコンは、すべて1枚のシートに入れることができ、各セルに動きの1ステップが収まります。アニメーションを見るには、フレームを一定の速度で次々に表示する必要があり、それはまさにアニメーションGIFが行うことです。このツールはシートをフレームに切り分け、順番に再生し、ブラウザ、チャットアプリ、ドキュメント、ゲームのプロトタイプで使える標準的なGIFファイルとして保存します。</p></section>
 <section><h2>スプライトシートからGIFを作る方法</h2><ol class="steps"><li>上のボックスにスプライトシート画像を開く、ドロップ、または貼り付けてください。透明度のあるPNGファイルが最適ですが、JPG、WebP、GIF、BMPのシートも受け付けます。サンプルを試すを押して、跳ねるボールのシートでツールの動作を見ることもできます。</li><li>各フレームが自分のセルに収まるように列数と行数を設定し、次に1秒あたりのフレーム数で速度を調整してください。ライブプレビューは即座に更新されるため、グリッドを微調整しながらアニメーションを確認できます。フレームがずれて見える場合は、その他のオプションを開き、余白、間隔、または正確なフレームサイズを設定してください。</li><li>GIFを作成を押し、完成したアニメーションGIFをダウンロードしてください。全体の処理はブラウザ内で行われるため、何もアップロードされず、アカウントも不要で、GIFに透かしも入りません。</li></ol></section>
@@ -251,6 +246,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>ホーム</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>スプライト</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>アニメ</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>概要</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>連絡先</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "読み込み済み", "day": "昼", "night": "夜", "framesWord": "フレーム", "loadedStatus": "スプライトシートを読み込みました。プレビューを確認して、GIFを作成を押してください。", "loading": "ブラウザでスプライトシートを読み込んでいます...", "done": "完了しました。GIFをダウンロードできます。", "doneShort": "GIF準備完了", "onlyImage": "画像ファイル（PNG、JPG、WebP、GIF、BMP）を選んでください。", "decodeError": "この画像を読み取れませんでした。破損しているか、実際の画像ファイルではない可能性があります。", "making": "ブラウザでGIFを作成しています...", "makeError": "GIFを作成できませんでした。フレーム数を減らすか、出力サイズを小さくしてみてください。"};</script>
-<script src="/assets/app.js?v=d9423cd8" defer></script>
+<script src="/assets/app.js?v=02076b97" defer></script>
 </body>
 </html>

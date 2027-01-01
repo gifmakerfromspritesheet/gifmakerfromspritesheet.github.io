@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
+<link rel="stylesheet" href="/assets/style.css?v=9e4661cc">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -61,7 +61,8 @@
 <main>
 <div class="hero"><div class="wrap"><h1>Criador de GIF a partir de folha de sprites</h1><p>Transforme uma única imagem de folha de sprites em um GIF animado suave em segundos. Tudo funciona no seu navegador, então sua arte nunca sai do seu dispositivo.</p><span class="trust-pill">100% privado, zero envio</span></div></div>
 
-<div class="wrap"><div class="tool-card">
+<div class="wrap"><div class="howto-row"><button class="howto-btn" id="howto-btn" type="button" aria-pressed="false">&#9654; Como usar a ferramenta</button></div>
+<div class="tool-card">
 <div class="tool-grid">
 <div>
 <div class="dropzone" id="dropzone">
@@ -90,7 +91,6 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Criar GIF</button>
 <button class="quiet" id="reset-btn" type="button">Redefinir</button>
-<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Como usar</button>
 </div>
 <details class="easy-details"><summary>Mais opções</summary>
 <div class="option-row">
@@ -136,13 +136,8 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
-<div class="howto-backdrop" id="howto-backdrop" hidden>
-<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
-<div class="howto-head"><h2 id="howto-title">Como usar</h2>
-<button class="quiet howto-close" id="howto-close" type="button" aria-label="Fechar">&times;</button></div>
-<ol class="howto-steps"><li>Abra sua folha de sprites com o botão Abrir folha de sprites, solte-a na caixa ou cole com Ctrl+V. Não tem uma à mão? Toque em Testar exemplo.</li><li>Defina Colunas e Linhas para que cada quadro fique em sua própria célula e depois ajuste a Velocidade em FPS.</li><li>Confira a prévia ao vivo. A animação deve tocar suave, sem deslocamento e sem poses cortadas.</li><li>Se precisar, abra Mais opções para definir o espaçamento, o deslocamento X e Y, o intervalo de quadros inicial e final, a ordem vai e volta ou a escala de saída.</li><li>Toque em Criar GIF.</li><li>Toque em Baixar GIF para salvar seu GIF animado.</li><li>Toque em Redefinir para limpar a folha e começar de novo.</li></ol>
-</div>
-</div>
+<div class="howto-tip" id="howto-tip" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="howto-data">{"steps": ["Abra sua folha de sprites com o botão Abrir folha de sprites, solte-a na caixa ou cole com Ctrl+V. Não tem uma à mão? Toque em Testar exemplo.", "Defina Colunas e Linhas para que cada quadro fique em sua própria célula e depois ajuste a Velocidade em FPS.", "Confira a prévia ao vivo. A animação deve tocar suave, sem deslocamento e sem poses cortadas.", "Se precisar, abra Mais opções para definir o espaçamento, o deslocamento X e Y, o intervalo de quadros inicial e final, a ordem vai e volta ou a escala de saída.", "Toque em Criar GIF.", "Toque em Baixar GIF para salvar seu GIF animado.", "Toque em Redefinir para limpar a folha e começar de novo."], "stop": "Parar o tour", "ready": "Pronto para usar a ferramenta!", "stopped": "Tour interrompido"}</script>
 <div class="wrap">
 <section><h2>O que é uma folha de sprites?</h2><p>Uma folha de sprites é uma única imagem que contém muitas imagens pequenas, chamadas quadros ou sprites, organizadas em uma grade organizada de colunas e linhas. Desenvolvedores de jogos e animadores usam folhas de sprites porque um único arquivo é mais fácil de carregar, compartilhar e gerenciar do que dezenas de imagens separadas. Um personagem andando, uma moeda girando, um efeito de explosão ou um ícone piscando podem viver em uma única folha, com cada célula guardando um passo do movimento. Para ver a animação, os quadros precisam ser mostrados um após o outro em uma velocidade constante, que é exatamente o que um GIF animado faz. Esta ferramenta corta sua folha em quadros, reproduz os quadros em ordem e salva o resultado como um arquivo GIF padrão que funciona em navegadores, aplicativos de chat, documentos e protótipos de jogos.</p></section>
 <section><h2>Como criar um GIF a partir de uma folha de sprites</h2><ol class="steps"><li>Abra, solte ou cole sua imagem de folha de sprites na caixa acima. Arquivos PNG com transparência funcionam melhor, mas folhas JPG, WebP, GIF e BMP também são aceitas. Você também pode pressionar Testar exemplo para ver a ferramenta funcionar com uma folha de uma bola quicando.</li><li>Defina o número de colunas e linhas para que cada quadro fique dentro da sua própria célula e depois ajuste a velocidade em quadros por segundo. A prévia ao vivo atualiza na hora, então você pode ver a animação enquanto ajusta a grade. Se os quadros parecerem deslocados, abra Mais opções e defina a margem, o espaçamento ou o tamanho exato do quadro.</li><li>Pressione Criar GIF e depois baixe o GIF animado pronto. Todo o processo acontece dentro do seu navegador, então nada é enviado, nenhuma conta é necessária e o GIF não tem marca d&#x27;água.</li></ol></section>
@@ -251,6 +246,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Início</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animar</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>Sobre</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contato</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Carregado", "day": "Dia", "night": "Noite", "framesWord": "quadros", "loadedStatus": "Folha de sprites carregada. Confira a prévia e depois pressione Criar GIF.", "loading": "Carregando a folha de sprites no seu navegador...", "done": "Pronto. Seu GIF está pronto para baixar.", "doneShort": "GIF pronto", "onlyImage": "Escolha um arquivo de imagem (PNG, JPG, WebP, GIF ou BMP).", "decodeError": "Não foi possível ler esta imagem. Ela pode estar danificada ou não ser um arquivo de imagem real.", "making": "Criando seu GIF no seu navegador...", "makeError": "Não foi possível criar o GIF. Tente menos quadros ou um tamanho de saída menor."};</script>
-<script src="/assets/app.js?v=d9423cd8" defer></script>
+<script src="/assets/app.js?v=02076b97" defer></script>
 </body>
 </html>

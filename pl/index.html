@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=d8c93c2a">
+<link rel="stylesheet" href="/assets/style.css?v=9e4661cc">
 <script>try{var th=localStorage.getItem("theme");if(th==="night"||th==="day")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
 
 </head>
@@ -61,7 +61,8 @@
 <main>
 <div class="hero"><div class="wrap"><h1>Kreator GIF z arkusza sprite</h1><p>Zamień jeden obraz arkusza sprite w płynny animowany GIF w kilka sekund. Wszystko działa w przeglądarce, więc Twoje grafiki nigdy nie opuszczają urządzenia.</p><span class="trust-pill">100% prywatnie, zero wysyłania</span></div></div>
 
-<div class="wrap"><div class="tool-card">
+<div class="wrap"><div class="howto-row"><button class="howto-btn" id="howto-btn" type="button" aria-pressed="false">&#9654; Jak używać narzędzia</button></div>
+<div class="tool-card">
 <div class="tool-grid">
 <div>
 <div class="dropzone" id="dropzone">
@@ -90,7 +91,6 @@
 <div class="tool-actions">
 <button class="btn" id="make-btn" type="button" disabled>Utwórz GIF</button>
 <button class="quiet" id="reset-btn" type="button">Resetuj</button>
-<button class="btn secondary small howto-btn" id="howto-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="howto-dialog">Jak używać</button>
 </div>
 <details class="easy-details"><summary>Więcej opcji</summary>
 <div class="option-row">
@@ -136,13 +136,8 @@
 </div>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
-<div class="howto-backdrop" id="howto-backdrop" hidden>
-<div class="howto-dialog" id="howto-dialog" role="dialog" aria-modal="true" aria-labelledby="howto-title">
-<div class="howto-head"><h2 id="howto-title">Jak używać</h2>
-<button class="quiet howto-close" id="howto-close" type="button" aria-label="Zamknij">&times;</button></div>
-<ol class="howto-steps"><li>Otwórz arkusz sprite&#x27;ów przyciskiem Otwórz arkusz sprite&#x27;ów, upuść go w polu albo wklej przez Ctrl+V. Nie masz arkusza pod ręką? Kliknij Wypróbuj przykład.</li><li>Ustaw Kolumny i Wiersze tak, aby każda klatka była we własnej komórce, a potem ustaw Prędkość w FPS.</li><li>Sprawdź podgląd na żywo. Animacja powinna odtwarzać się płynnie, bez przesunięć i bez uciętych póz.</li><li>W razie potrzeby otwórz Więcej opcji, aby ustawić odstępy, przesunięcie X i Y, zakres klatek początkowej i końcowej, kolejność ping-pong albo skalę wyjściową.</li><li>Kliknij Utwórz GIF.</li><li>Kliknij Pobierz GIF, aby zapisać animowany GIF.</li><li>Kliknij Resetuj, aby wyczyścić arkusz i zacząć od nowa.</li></ol>
-</div>
-</div>
+<div class="howto-tip" id="howto-tip" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="howto-data">{"steps": ["Otwórz arkusz sprite'ów przyciskiem Otwórz arkusz sprite'ów, upuść go w polu albo wklej przez Ctrl+V. Nie masz arkusza pod ręką? Kliknij Wypróbuj przykład.", "Ustaw Kolumny i Wiersze tak, aby każda klatka była we własnej komórce, a potem ustaw Prędkość w FPS.", "Sprawdź podgląd na żywo. Animacja powinna odtwarzać się płynnie, bez przesunięć i bez uciętych póz.", "W razie potrzeby otwórz Więcej opcji, aby ustawić odstępy, przesunięcie X i Y, zakres klatek początkowej i końcowej, kolejność ping-pong albo skalę wyjściową.", "Kliknij Utwórz GIF.", "Kliknij Pobierz GIF, aby zapisać animowany GIF.", "Kliknij Resetuj, aby wyczyścić arkusz i zacząć od nowa."], "stop": "Zatrzymaj przewodnik", "ready": "Gotowe do użycia narzędzia!", "stopped": "Przewodnik zatrzymany"}</script>
 <div class="wrap">
 <section><h2>Czym jest arkusz sprite?</h2><p>Arkusz sprite to jeden obraz zawierający wiele małych obrazków, zwanych klatkami lub sprite, ułożonych w schludną siatkę kolumn i wierszy. Twórcy gier i animatorzy używają arkuszy sprite, ponieważ jeden plik łatwiej wczytać, udostępnić i zarządzać nim niż dziesiątkami osobnych obrazów. Idąca postać, obracająca się moneta, efekt eksplozji lub migająca ikona mogą wszystkie znajdować się na jednym arkuszu, przy czym każda komórka zawiera jeden krok ruchu. Aby zobaczyć animację, klatki muszą być pokazywane jedna po drugiej ze stałą prędkością, a dokładnie to robi animowany GIF. To narzędzie tnie Twój arkusz na klatki, odtwarza je w kolejności i zapisuje wynik jako standardowy plik GIF, który działa w przeglądarkach, aplikacjach do czatu, dokumentach i prototypach gier.</p></section>
 <section><h2>Jak utworzyć GIF z arkusza sprite</h2><ol class="steps"><li>Otwórz, upuść lub wklej obraz arkusza sprite do pola powyżej. Pliki PNG z przezroczystością działają najlepiej, ale arkusze JPG, WebP, GIF i BMP są również akceptowane. Możesz też nacisnąć Wypróbuj przykład, aby zobaczyć działanie narzędzia na arkuszu z odbijającą się piłką.</li><li>Ustaw liczbę kolumn i wierszy tak, aby każda klatka mieściła się we własnej komórce, a następnie dostosuj prędkość w klatkach na sekundę. Podgląd na żywo aktualizuje się natychmiast, więc możesz oglądać animację podczas dokładnego ustawiania siatki. Jeśli klatki wyglądają na przesunięte, otwórz Więcej opcji i ustaw margines, odstęp lub dokładny rozmiar klatki.</li><li>Naciśnij Utwórz GIF, a następnie pobierz gotowy animowany GIF. Cały proces odbywa się w przeglądarce, więc nic nie jest wysyłane, konto nie jest potrzebne, a GIF nie ma znaku wodnego.</li></ol></section>
@@ -251,6 +246,6 @@
 </div></div></footer>
 <nav class="mobile-dock"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Start</span></a><a href="/sprite-sheet-to-gif/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Sprite</span></a><a href="/sprite-sheet-to-gif-transparent/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-3 5 4"/></svg><span>PNG</span></a><a href="/animated-sprite-maker/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg><span>Animuj</span></a><a href="/about/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.5" fill="currentColor"/></svg><span>O nas</span></a><a href="/contact/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Kontakt</span></a></nav>
 <script>window.TOOL_TEXT={"loaded": "Wczytano", "day": "Dzień", "night": "Noc", "framesWord": "klatek", "loadedStatus": "Arkusz sprite wczytany. Sprawdź podgląd, a następnie naciśnij Utwórz GIF.", "loading": "Wczytywanie arkusza sprite w przeglądarce...", "done": "Gotowe. Twój GIF jest gotowy do pobrania.", "doneShort": "GIF gotowy", "onlyImage": "Wybierz plik graficzny (PNG, JPG, WebP, GIF lub BMP).", "decodeError": "Nie udało się odczytać tego obrazu. Może być uszkodzony lub nie jest prawdziwym plikiem graficznym.", "making": "Tworzenie Twojego GIF w przeglądarce...", "makeError": "Nie udało się utworzyć GIF. Spróbuj mniejszej liczby klatek lub mniejszego rozmiaru wyjściowego."};</script>
-<script src="/assets/app.js?v=d9423cd8" defer></script>
+<script src="/assets/app.js?v=02076b97" defer></script>
 </body>
 </html>
